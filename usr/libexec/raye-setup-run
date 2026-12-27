@@ -127,9 +127,16 @@ hyprland_offline() {
 # In the background: a slow or failing Windows disk can hold its probe for
 # minutes, and Setup's window does not wait for it. Nothing in the
 # background keeps the lock (9), or the next Setup could not start.
+# This look and raye-disks take turns (8): it lays a layer over Windows for a
+# moment, and a disk with a layer on it counts as in use. What they start
+# never keeps the turn.
+look_wait=60
 look_at_windows() {
-    { sudo -n /usr/libexec/raye-preflight; echo checked; } >"$dir/preflight.tmp" 2>/dev/null
-    mv -f "$dir/preflight.tmp" "$dir/preflight"
+    {
+        flock --wait "$look_wait" 8
+        { sudo -n /usr/libexec/raye-preflight; echo checked; } 8>&- >"$dir/preflight.tmp" 2>/dev/null
+        mv -f "$dir/preflight.tmp" "$dir/preflight"
+    } 8>"$dir/looking"
 }
 rm -f "$dir/preflight"
 look_at_windows 9>&- &
@@ -138,8 +145,18 @@ look_at_windows 9>&- &
 # In the background: os-prober takes its time on a disk with several systems,
 # and the page says it is still looking.
 read_disks() {
-    sudo -n /usr/libexec/raye-disks > "$dir/disks.tmp" 2>/dev/null &&
-        mv -f "$dir/disks.tmp" "$dir/disks.json"
+    local mine=$dir/disks.$BASHPID.tmp waited try
+    {
+        for try in 1 2 3; do
+            waited=1
+            flock --wait "$look_wait" 8 || waited=0
+            sudo -n /usr/libexec/raye-disks 8>&- > "$mine" 2>/dev/null || { rm -f "$mine"; return 1; }
+            # read without its turn: "in use" may be our own look at Windows
+            [ "$waited" = 0 ] && grep -q '"blocked": "in-use"' "$mine" || break
+            logger -t raye-setup "a disk was read as in use while the look at Windows still ran (try $try)"
+        done
+        mv -f "$mine" "$dir/disks.json"
+    } 8>"$dir/looking"
 }
 read_disks 9>&- &
 check_media() {

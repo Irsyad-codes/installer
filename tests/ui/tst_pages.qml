@@ -741,6 +741,56 @@ Item {
                 verify(words.indexOf(S.t("en", key)) < 0, words)
         }
 
+        // ---- BitLocker: a title of its own, the others keep theirs
+        function test_bitlocker_is_said_first_and_large() {
+            const page = load("Language.qml", "language")
+            const title = S.t("en", "bitlockerTitle"), others = S.t("en", "beforeTitle")
+            page.findings = ["hibernated"]
+            wait(20)
+            verify(shown(page).indexOf(title) < 0 && shown(page).indexOf(others) >= 0)
+            compare(page.also, "")
+            page.findings = ["hibernated", "bitlocker"]
+            wait(20)
+            const words = shown(page)
+            verify(words.indexOf(title) >= 0 && words.indexOf(title) < words.indexOf(others), words.join(" | "))
+            verify(words.indexOf(S.t("en", "bitlocker")) > words.indexOf(title))
+            verify(page.also.indexOf(title) === 0)
+            page.findings = ["bitlocker"]
+            wait(20)
+            verify(shown(page).indexOf(others) < 0, "a title with nothing under it")
+        }
+
+        function test_the_languages_keep_their_place_on_a_small_screen_data() {
+            const rows = []
+            for (const lang of S.languages.map(l => l.code || l))
+                for (const found of [["bitlocker"], ["bitlocker", "hibernated"]])
+                    rows.push({ tag: lang + " " + found.join("+"), lang: lang, found: found })
+            return rows
+        }
+        function test_the_languages_keep_their_place_on_a_small_screen(data) {
+            loader.anchors.fill = undefined
+            loader.width = 800
+            loader.height = 520
+            const page = load("Language.qml", "language")
+            page.lang = data.lang
+            page.windowsStart = true
+            page.findings = data.found
+            wait(50)
+            const notices = named(page, "notices"), button = named(page, "windowsButton")
+            const list = notices.parent.children.find(c => c.chosenIndex !== undefined)
+            const sizes = [list.height, notices.height, notices.contentHeight]
+            const ends = notices.y + notices.height <= notices.parent.height + 1
+            const scrolls = notices.activeFocusOnTab
+            button.forceActiveFocus()
+            wait(120)
+            const at = button.mapToItem(notices, 0, 0).y
+            const seen = at >= 0 && at + button.height <= notices.height + 1
+            loader.anchors.fill = root
+            verify(list.height >= 0 && sizes[0] >= 120, "languages: " + sizes)
+            verify(sizes[1] >= 100 && scrolls && ends, "notices: " + sizes)
+            verify(seen, "the button stays under the edge: " + at)
+        }
+
         // ---- "This PC can't run Raye" only once the check has said so
         function requirements(rows, all, mandatory) {
             requirementRows.clear()

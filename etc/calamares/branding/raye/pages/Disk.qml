@@ -18,6 +18,7 @@ import QtQuick.Controls
 import QtQuick.Layouts
 import QtQuick.Window
 import QtQuick.Templates as T
+import org.kde.kirigami as Kirigami
 import org.raye.setup
 
 import "../strings.js" as S
@@ -59,6 +60,8 @@ RayeFrame {
         if (daemonBridge.daemonAvailable)
             daemonBridge.probe()
     }
+    readonly property bool locked: disk !== null && disk.windowsLocked === true && !Logic.pluggedIn(disk)
+    also: locked ? S.t(lang, "bitlockerTitle") + ". " + S.t(lang, "bitlocker") : ""
     onShown: (backward) => { save() }
 
     function load() {
@@ -265,6 +268,46 @@ RayeFrame {
                 wrapMode: Text.WordWrap
                 Accessible.role: Accessible.Heading
                 Accessible.name: text
+            }
+
+            // BitLocker, before the choices: whoever erases loses files nobody can read
+            Rectangle {
+                objectName: "bitlockerCard"
+                Layout.fillWidth: true
+                visible: page.locked
+                implicitHeight: lockedBox.implicitHeight + 24
+                radius: Theme.radiusControl
+                color: Qt.alpha(Theme.caution, 0.10)
+                border.color: Qt.alpha(Theme.caution, 0.35)
+                ColumnLayout {
+                    id: lockedBox
+                    anchors { left: parent.left; right: parent.right; top: parent.top; margins: 12 }
+                    spacing: 6
+                    RowLayout {
+                        Layout.fillWidth: true
+                        spacing: 10
+                        Kirigami.Icon {
+                            source: "dialog-warning"
+                            Layout.preferredWidth: 28
+                            Layout.preferredHeight: 28
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            text: S.t(page.lang, "bitlockerTitle")
+                            font: Theme.subtitle
+                            color: Theme.textPrimary
+                            wrapMode: Text.WordWrap
+                            Accessible.role: Accessible.Heading
+                        }
+                    }
+                    Text {
+                        Layout.fillWidth: true
+                        text: S.t(page.lang, "bitlocker")
+                        font: Theme.body
+                        color: Theme.textPrimary
+                        wrapMode: Text.WordWrap
+                    }
+                }
             }
 
             // the choices

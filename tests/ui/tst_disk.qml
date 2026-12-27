@@ -391,6 +391,45 @@ TestCase {
         compare(made.option.mode, "replace")
         verify(made.complete)
     }
+    function test_only_a_bitlocker_disk_says_that_its_files_are_lost_data() {
+        return S.languages.map(l => ({ tag: l.code || l, lang: l.code || l }))
+    }
+    function test_only_a_bitlocker_disk_says_that_its_files_are_lost(data) {
+        const words = S.t(data.lang, "confirmEraseBitlocker")
+        verify(words.indexOf("BitLocker") >= 0, words)
+        const erase = { mode: "erase" }
+        const windows = { mode: "replace", name: "Windows", fstype: "BitLocker", bytes: 100 * gib }
+        const other = { mode: "replace", name: "Arch Linux", fstype: "btrfs", bytes: 100 * gib }
+        const locked = Object.assign(linuxDisk(), { bitlocker: true })
+        const says = (option, disk) => Logic.confirm(option, disk, data.lang, [disk]).text.indexOf(words) >= 0
+        verify(says(erase, locked) && says(windows, locked))
+        verify(!says(other, locked), "another system goes, the locked Windows stays")
+        verify(!says(erase, linuxDisk()) && !says(other, linuxDisk()))
+    }
+    function test_bitlocker_has_a_title_of_its_own_and_only_bitlocker() {
+        const locked = Object.assign(linuxDisk(), { bitlocker: true, windowsLocked: true })
+        const plain = page([linuxDisk()])
+        verify(!named(plain, "bitlockerCard").visible && plain.also === "")
+        // a locked data partition, and a stick from another PC: not this PC's Windows
+        verify(!named(page([Object.assign(linuxDisk(), { bitlocker: true, windowsLocked: false })]), "bitlockerCard").visible)
+        verify(!named(page([Object.assign({}, locked, { where: "usb-stick" })]), "bitlockerCard").visible)
+        const made = page([locked])
+        verify(named(made, "bitlockerCard").visible)
+        verify(made.also.indexOf(S.t("en", "bitlockerTitle")) === 0, made.also)
+        const card = named(made, "bitlockerCard"), choice = find(made, Logic.title(made.options[0], made.disk, "en"))
+        verify(card.mapToItem(made, 0, 0).y < choice.mapToItem(made, 0, 0).y, "the choices come first")
+    }
+    function test_the_bitlocker_question_never_starts_on_erase() {
+        const made = page([Object.assign(linuxDisk(), { bitlocker: true })])
+        made.ask(3)
+        verify(made.question.text.indexOf(S.t("en", "confirmEraseBitlocker")) > 0)
+        // no button has the focus: Enter erases nothing
+        keyClick(Qt.Key_Return)
+        verify(made.asking === 3 && made.option === null)
+        keyClick(Qt.Key_Escape)
+        compare(made.asking, -1)
+        compare(made.option, null)
+    }
     function test_saying_no_keeps_the_disk_as_it_was() {
         const made = page([linuxDisk()])
         made.ask(3)

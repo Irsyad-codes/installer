@@ -70,6 +70,8 @@ LINUX_ROOM = 10 * GIB
 NEVER_SHRUNK = {"xfs": "xfs", "crypto_LUKS": "encrypted", "LVM2_member": "lvm"}
 
 # what raye-preflight says about a volume ntfsresize would refuse
+# no Windows fits in less
+WINDOWS_SMALLEST = 10 * GIB
 SHRINK_BLOCKERS = {"bitlocker", "hibernated", "ntfs-dirty", "ntfs-check",
                    "ntfs-busy", "ntfs-unknown",
                    # another Linux: not shut down cleanly, spread over
@@ -472,6 +474,14 @@ def report(firmware, disks):
             entry["options"], entry["refused"] = options_for(disk, firmware, disks)
         # erasing it deletes the only copy: the question says so
         entry["keptFiles"] = any(holds_kept_files(p) for p in disk["parts"])
+        # erasing it loses files nobody can read: the question says so
+        locked = any(p.get("fstype") == "BitLocker" for p in disk["parts"])
+        entry["bitlocker"] = locked or disk.get("signature") == "BitLocker"
+        # beside a Windows that can be read, the locked one is a data partition.
+        # Its start and recovery partitions carry its name too, but are small
+        entry["windowsLocked"] = locked and not any(
+            p.get("fstype") == "ntfs" and (p.get("os") or "").startswith("Windows")
+            and p["sectors"] * disk["sector"] >= WINDOWS_SMALLEST for p in disk["parts"])
         entry["empty"] = not disk.get("unreadable") and not disk["parts"] and not disk.get("signature")
         shown.append(entry)
     return {"firmware": firmware, "disks": shown}

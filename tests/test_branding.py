@@ -231,7 +231,7 @@ def test_the_warning_card_takes_its_title_from_one_function():
     system (2026-11-02 image). Which findings are Windows' doing is a list
     in strings.js, not a condition written into the page.
     """
-    assert "S.t(page.lang, S.beforeKey(page.findings))" in LANGUAGE, LANGUAGE
+    assert "S.t(page.lang, S.beforeKey(page.otherFindings))" in LANGUAGE, LANGUAGE
     assert "beforeTitleDisk" not in LANGUAGE, (
         "the page must not pick the title itself"
     )

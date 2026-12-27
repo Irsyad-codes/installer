@@ -13,6 +13,7 @@ import io.calamares.ui 1.0
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
+import org.kde.kirigami as Kirigami
 import org.raye.setup
 
 import "../strings.js" as S
@@ -28,6 +29,9 @@ RayeFrame {
     text: S.t(lang, "languageText")
 
     property var findings: []
+    readonly property bool bitlocker: findings.indexOf("bitlocker") >= 0
+    readonly property var otherFindings: S.warnings(findings).filter(f => f !== "bitlocker")
+    also: bitlocker ? S.t(lang, "bitlockerTitle") + ". " + S.t(lang, "bitlocker") : ""
     property bool windowsStart: false
     property var cpu: ({})
     readonly property var cpuNotice: S.cpuNotice(cpu.verdict)
@@ -95,6 +99,7 @@ RayeFrame {
             id: languages
             Layout.fillWidth: true
             Layout.fillHeight: true
+            Layout.minimumHeight: 120
             focus: true
             lang: page.lang
             Accessible.name: page.title
@@ -120,186 +125,243 @@ RayeFrame {
             }
         }
 
-        Text {
+        // what there is to say, under the languages: it scrolls on a small screen
+        Flickable {
+            id: scroller
+            objectName: "notices"
+            readonly property bool scrolls: contentHeight > height + 1
             Layout.fillWidth: true
-            visible: !page.rayeWords
-            text: "Some of Setup is shown in English."
-            font: Theme.caption
-            color: Theme.textTertiary
-            wrapMode: Text.WordWrap
-        }
-
-        // Calamares answers "not satisfied" until its check has ended, and has
-        // no rows until then
-        Repeater {
-            id: checkedRequirements
-            model: config.requirementsModel
-            Item { visible: false }
-        }
-        Text {
-            visible: !config.requirementsModel.satisfiedRequirements && checkedRequirements.count === 0
-            Layout.topMargin: 8
-            Layout.fillWidth: true
-            text: S.t(page.lang, "checkingPc")
-            font: Theme.body
-            color: Theme.textSecondary
-            wrapMode: Text.WordWrap
-        }
-
-        // what keeps this PC from running Raye
-        Rectangle {
-            Layout.fillWidth: true
-            Layout.topMargin: 8
-            visible: !config.requirementsModel.satisfiedRequirements && checkedRequirements.count > 0
-            implicitHeight: needs.implicitHeight + 24
-            radius: Theme.radiusControl
-            color: Qt.alpha(needs.tone, 0.12)
-            border.color: Qt.alpha(needs.tone, 0.4)
-            ColumnLayout {
-                id: needs
-                readonly property color tone: config.requirementsModel.satisfiedMandatory ? Theme.caution : Theme.error
-                anchors { left: parent.left; right: parent.right; top: parent.top; margins: 12 }
-                spacing: 4
-                Text {
-                    visible: !config.requirementsModel.satisfiedMandatory
-                    Layout.fillWidth: true
-                    text: S.t(page.lang, "notReadyTitle")
-                    font: Theme.bodyStrong
-                    color: Theme.textPrimary
-                    wrapMode: Text.WordWrap
-                }
-                Repeater {
-                    model: config.unsatisfiedRequirements
-                    Text {
-                        required property string name
-                        required property string negatedText
-                        Layout.fillWidth: true
-                        // memory: Raye's words, what really happens below 2 GB
-                        text: "• " + (name === "ram" ? S.t(page.lang, "lowMemory") : negatedText)
-                        font: Theme.body
-                        color: Theme.textPrimary
-                        wrapMode: Text.WordWrap
-                    }
-                }
+            Layout.preferredHeight: Math.min(notices.implicitHeight, Math.max(0, parent.height - 140))
+            visible: notices.implicitHeight > 0
+            clip: true
+            contentHeight: notices.implicitHeight
+            boundsBehavior: Flickable.StopAtBounds
+            activeFocusOnTab: scrolls
+            Accessible.role: Accessible.Pane
+            Accessible.name: page.also
+            Keys.onDownPressed: contentY = Math.min(contentHeight - height, contentY + 40)
+            Keys.onUpPressed: contentY = Math.max(0, contentY - 40)
+            ScrollBar.vertical: ScrollBar {
+                policy: scroller.scrolls ? ScrollBar.AlwaysOn : ScrollBar.AlwaysOff
             }
-        }
 
-        // an old processor: said, never in the way
-        Rectangle {
-            readonly property color tone: page.cpuNotice && page.cpuNotice.severe ? Theme.error : Theme.caution
-            Layout.fillWidth: true
-            Layout.topMargin: 8
-            visible: page.cpuNotice !== null
-            implicitHeight: processor.implicitHeight + 24
-            radius: Theme.radiusControl
-            color: Qt.alpha(tone, 0.10)
-            border.color: Qt.alpha(tone, 0.35)
+            FollowFocus { view: scroller }
+
             ColumnLayout {
-                id: processor
-                anchors { left: parent.left; right: parent.right; top: parent.top; margins: 12 }
-                spacing: 4
+                id: notices
+                width: scroller.width - (scroller.scrolls ? 12 : 0)
+                spacing: 10
+
                 Text {
                     Layout.fillWidth: true
-                    text: page.cpuNotice ? S.t(page.lang, page.cpuNotice.title) : ""
-                    font: Theme.bodyStrong
-                    color: Theme.textPrimary
+                    visible: !page.rayeWords
+                    text: "Some of Setup is shown in English."
+                    font: Theme.caption
+                    color: Theme.textTertiary
                     wrapMode: Text.WordWrap
                 }
+
+                // Calamares answers "not satisfied" until its check has ended, and has
+                // no rows until then
+                Repeater {
+                    id: checkedRequirements
+                    model: config.requirementsModel
+                    Item { visible: false }
+                }
                 Text {
+                    visible: !config.requirementsModel.satisfiedRequirements && checkedRequirements.count === 0
+                    Layout.topMargin: 8
                     Layout.fillWidth: true
-                    text: page.cpuNotice ? S.t(page.lang, page.cpuNotice.text) : ""
+                    text: S.t(page.lang, "checkingPc")
                     font: Theme.body
                     color: Theme.textSecondary
                     wrapMode: Text.WordWrap
                 }
-            }
-        }
 
-        // what to fix in Windows first
-        Rectangle {
-            Layout.fillWidth: true
-            Layout.topMargin: 8
-            visible: S.warnings(page.findings).length > 0
-            implicitHeight: before.implicitHeight + 24
-            radius: Theme.radiusControl
-            color: Qt.alpha(Theme.caution, 0.10)
-            border.color: Qt.alpha(Theme.caution, 0.35)
-            ColumnLayout {
-                id: before
-                anchors { left: parent.left; right: parent.right; top: parent.top; margins: 12 }
-                spacing: 6
-                Text {
+                // what keeps this PC from running Raye
+                Rectangle {
                     Layout.fillWidth: true
-                    text: S.t(page.lang, S.beforeKey(page.findings))
-                    font: Theme.bodyStrong
-                    color: Theme.textPrimary
-                    wrapMode: Text.WordWrap
-                }
-                Repeater {
-                    model: S.warnings(page.findings)
-                    Text {
-                        required property string modelData
-                        Layout.fillWidth: true
-                        text: S.t(page.lang, S.findingKey(modelData))
-                        font: Theme.body
-                        color: Theme.textSecondary
-                        wrapMode: Text.WordWrap
+                    Layout.topMargin: 8
+                    visible: !config.requirementsModel.satisfiedRequirements && checkedRequirements.count > 0
+                    implicitHeight: needs.implicitHeight + 24
+                    radius: Theme.radiusControl
+                    color: Qt.alpha(needs.tone, 0.12)
+                    border.color: Qt.alpha(needs.tone, 0.4)
+                    ColumnLayout {
+                        id: needs
+                        readonly property color tone: config.requirementsModel.satisfiedMandatory ? Theme.caution : Theme.error
+                        anchors { left: parent.left; right: parent.right; top: parent.top; margins: 12 }
+                        spacing: 4
+                        Text {
+                            visible: !config.requirementsModel.satisfiedMandatory
+                            Layout.fillWidth: true
+                            text: S.t(page.lang, "notReadyTitle")
+                            font: Theme.bodyStrong
+                            color: Theme.textPrimary
+                            wrapMode: Text.WordWrap
+                        }
+                        Repeater {
+                            model: config.unsatisfiedRequirements
+                            Text {
+                                required property string name
+                                required property string negatedText
+                                Layout.fillWidth: true
+                                // memory: Raye's words, what really happens below 2 GB
+                                text: "• " + (name === "ram" ? S.t(page.lang, "lowMemory") : negatedText)
+                                font: Theme.body
+                                color: Theme.textPrimary
+                                wrapMode: Text.WordWrap
+                            }
+                        }
                     }
                 }
-                Text {
+
+                // an old processor: said, never in the way
+                Rectangle {
+                    readonly property color tone: page.cpuNotice && page.cpuNotice.severe ? Theme.error : Theme.caution
                     Layout.fillWidth: true
-                    visible: S.eraseStillFine(page.findings)
-                    text: S.t(page.lang, "eraseStillFine")
-                    font: Theme.caption
-                    color: Theme.textTertiary
-                    wrapMode: Text.WordWrap
+                    Layout.topMargin: 8
+                    visible: page.cpuNotice !== null
+                    implicitHeight: processor.implicitHeight + 24
+                    radius: Theme.radiusControl
+                    color: Qt.alpha(tone, 0.10)
+                    border.color: Qt.alpha(tone, 0.35)
+                    ColumnLayout {
+                        id: processor
+                        anchors { left: parent.left; right: parent.right; top: parent.top; margins: 12 }
+                        spacing: 4
+                        Text {
+                            Layout.fillWidth: true
+                            text: page.cpuNotice ? S.t(page.lang, page.cpuNotice.title) : ""
+                            font: Theme.bodyStrong
+                            color: Theme.textPrimary
+                            wrapMode: Text.WordWrap
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            text: page.cpuNotice ? S.t(page.lang, page.cpuNotice.text) : ""
+                            font: Theme.body
+                            color: Theme.textSecondary
+                            wrapMode: Text.WordWrap
+                        }
+                    }
                 }
-                SubtleButton {
-                    objectName: "windowsButton"
+
+                // what to fix in Windows first
+                Rectangle {
+                    Layout.fillWidth: true
+                    Layout.topMargin: 8
+                    visible: S.warnings(page.findings).length > 0
+                    implicitHeight: before.implicitHeight + 24
+                    radius: Theme.radiusControl
+                    color: Qt.alpha(Theme.caution, 0.10)
+                    border.color: Qt.alpha(Theme.caution, 0.35)
+                    ColumnLayout {
+                        id: before
+                        anchors { left: parent.left; right: parent.right; top: parent.top; margins: 12 }
+                        spacing: 6
+                        // the one that costs people their files gets a title of its own
+                        RowLayout {
+                            objectName: "bitlockerRow"
+                            Layout.fillWidth: true
+                            visible: page.bitlocker
+                            spacing: 10
+                            Kirigami.Icon {
+                                source: "dialog-warning"
+                                Layout.preferredWidth: 28
+                                Layout.preferredHeight: 28
+                            }
+                            Text {
+                                Layout.fillWidth: true
+                                text: S.t(page.lang, "bitlockerTitle")
+                                font: Theme.subtitle
+                                color: Theme.textPrimary
+                                wrapMode: Text.WordWrap
+                                Accessible.role: Accessible.Heading
+                            }
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            visible: page.bitlocker
+                            text: S.t(page.lang, "bitlocker")
+                            font: Theme.body
+                            color: Theme.textPrimary
+                            wrapMode: Text.WordWrap
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            visible: page.otherFindings.length > 0
+                            text: S.t(page.lang, S.beforeKey(page.otherFindings))
+                            font: Theme.bodyStrong
+                            color: Theme.textPrimary
+                            wrapMode: Text.WordWrap
+                        }
+                        Repeater {
+                            model: page.otherFindings
+                            Text {
+                                required property string modelData
+                                Layout.fillWidth: true
+                                text: S.t(page.lang, S.findingKey(modelData))
+                                font: Theme.body
+                                color: Theme.textSecondary
+                                wrapMode: Text.WordWrap
+                            }
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            visible: S.eraseStillFine(page.findings)
+                            text: S.t(page.lang, "eraseStillFine")
+                            font: Theme.caption
+                            color: Theme.textTertiary
+                            wrapMode: Text.WordWrap
+                        }
+                        SubtleButton {
+                            objectName: "windowsButton"
+                            Layout.topMargin: 4
+                            visible: page.windowsStart && S.forWindows(page.findings)
+                            text: S.t(page.lang, "startWindows")
+                            onClicked: Requests.send("power windows")
+                        }
+                    }
+                }
+
+                // hardware preflight summary from raye-installer-daemon when available
+                Rectangle {
+                    objectName: "daemonHardwareSummary"
+                    Layout.fillWidth: true
                     Layout.topMargin: 4
-                    visible: page.windowsStart && S.forWindows(page.findings)
-                    text: S.t(page.lang, "startWindows")
-                    onClicked: Requests.send("power windows")
+                    visible: daemonBridge.daemonAvailable && daemonBridge.preflightVerdict !== ""
+                    implicitHeight: hwSummary.implicitHeight + 16
+                    radius: Theme.radiusControl
+                    color: Theme.controlFill
+                    border.color: Theme.controlStroke
+                    ColumnLayout {
+                        id: hwSummary
+                        anchors { left: parent.left; right: parent.right; top: parent.top; margins: 8 }
+                        spacing: 2
+                        Text {
+                            Layout.fillWidth: true
+                            text: S.t(page.lang, "hardwareSummaryTitle")
+                            font: Theme.caption
+                            color: Theme.textTertiary
+                            wrapMode: Text.WordWrap
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            // the processor's level is in the log (raye-cpu-check)
+                            text: [
+                                S.t(page.lang, daemonBridge.uefiMode ? "firmwareUefi" : "firmwareBios"),
+                                page.probedTargetDiskCount === 1
+                                    ? S.t(page.lang, "diskCountOne")
+                                    : S.t(page.lang, "diskCountMany", [page.probedTargetDiskCount])
+                            ].join(" · ")
+                            font: Theme.caption
+                            color: Theme.textSecondary
+                            wrapMode: Text.WordWrap
+                        }
+                    }
                 }
             }
         }
-
-        // hardware preflight summary from raye-installer-daemon when available
-        Rectangle {
-            objectName: "daemonHardwareSummary"
-            Layout.fillWidth: true
-            Layout.topMargin: 4
-            visible: daemonBridge.daemonAvailable && daemonBridge.preflightVerdict !== ""
-            implicitHeight: hwSummary.implicitHeight + 16
-            radius: Theme.radiusControl
-            color: Theme.controlFill
-            border.color: Theme.controlStroke
-            ColumnLayout {
-                id: hwSummary
-                anchors { left: parent.left; right: parent.right; top: parent.top; margins: 8 }
-                spacing: 2
-                Text {
-                    Layout.fillWidth: true
-                    text: S.t(page.lang, "hardwareSummaryTitle")
-                    font: Theme.caption
-                    color: Theme.textTertiary
-                    wrapMode: Text.WordWrap
-                }
-                Text {
-                    Layout.fillWidth: true
-                    // the processor's level is in the log (raye-cpu-check)
-                    text: [
-                        S.t(page.lang, daemonBridge.uefiMode ? "firmwareUefi" : "firmwareBios"),
-                        page.probedTargetDiskCount === 1
-                            ? S.t(page.lang, "diskCountOne")
-                            : S.t(page.lang, "diskCountMany", [page.probedTargetDiskCount])
-                    ].join(" · ")
-                    font: Theme.caption
-                    color: Theme.textSecondary
-                    wrapMode: Text.WordWrap
-                }
-            }
-        }
-
     }
 }

@@ -262,11 +262,13 @@ function confirm(option, disk, lang, disks) {
     if (option.mode === "erase" && !disk.empty)
         return { title: S.t(lang, "confirmEraseTitle"),
                  text: S.t(lang, "confirmEraseText", [placed(disk, disks, lang)])
-                       + (disk.keptFiles ? " " + S.t(lang, "confirmEraseFiles") : ""),
+                       + (disk.keptFiles ? " " + S.t(lang, "confirmEraseFiles") : "")
+                       + (disk.bitlocker ? " " + S.t(lang, "confirmEraseBitlocker") : ""),
                  button: S.t(lang, "confirmErase"), danger: true }
     if (option.mode === "replace")
         return { title: S.t(lang, "confirmReplaceTitle", [systemName(option, lang)]),
-                 text: S.t(lang, "confirmReplaceText", [systemName(option, lang), size(option.bytes, lang)]),
+                 text: S.t(lang, "confirmReplaceText", [systemName(option, lang), size(option.bytes, lang)])
+                       + (option.fstype === "BitLocker" ? " " + S.t(lang, "confirmEraseBitlocker") : ""),
                  button: S.t(lang, "confirmReplace"), danger: true }
     if (option.mode === "keep")
         return { title: S.t(lang, "confirmKeepTitle", [systemName(option, lang)]),

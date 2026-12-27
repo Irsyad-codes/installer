@@ -467,6 +467,40 @@ def test_the_only_copy_of_kept_files_is_never_a_place_for_raye():
     assert core.report("efi", [d])["disks"][0]["keptFiles"] is False
 
 
+def test_only_a_disk_with_a_bitlocker_volume_says_so():
+    d = disk(windows())
+    assert core.report("efi", [d])["disks"][0]["bitlocker"] is False
+    d["parts"][2].update(fstype="BitLocker", findings=["bitlocker"], shrink_minimum=None)
+    shown = core.report("efi", [d])["disks"][0]
+    assert shown["bitlocker"] is True and shown["windowsLocked"] is True
+    # nothing beside it and nothing kept; Replace and Erase stay, and their question says it
+    modes = {o["mode"] for o in shown["options"]}
+    assert modes >= {"replace", "erase"} and not modes & {"shrink", "keep"}
+    assert [o["fstype"] for o in shown["options"] if o["mode"] == "replace"] == ["BitLocker"]
+    assert core.report("efi", [disk([], table="none")])["disks"][0]["bitlocker"] is False
+
+
+def test_a_locked_data_partition_is_not_called_windows():
+    parts = windows()
+    parts.append(part(5, align(parts[3]["start"] + parts[3]["sectors"]), 30, core.MS_BASIC_TYPE, "BitLocker",
+                      findings=["bitlocker"]))
+    shown = core.report("efi", [disk(parts)])["disks"][0]
+    assert shown["bitlocker"] is True and shown["windowsLocked"] is False
+    assert "shrink" in {o["mode"] for o in shown["options"]}
+
+
+@pytest.mark.parametrize("name", ["Windows 10 (loader)", "Windows Recovery Environment"])
+def test_the_small_partitions_of_a_locked_windows_do_not_hide_it(name):
+    parts = [part(1, 2048, 0.5, core.MS_BASIC_TYPE, "ntfs", os=name),
+             part(2, align(2048 + sectors(0.5)), 200, core.MS_BASIC_TYPE, "BitLocker", findings=["bitlocker"])]
+    assert core.report("bios", [disk(parts, table="dos")])["disks"][0]["windowsLocked"] is True
+
+
+def test_a_whole_disk_locked_without_partitions_counts():
+    shown = core.report("efi", [disk([], table="none", signature="BitLocker")])["disks"][0]
+    assert shown["bitlocker"] is True and shown["windowsLocked"] is False and shown["empty"] is False
+
+
 def test_an_unfinished_raye_is_replaced_not_made_smaller():
     d = disk([part(1, 2048, 120, fstype="btrfs", label="raye", shrink_minimum=GIB, findings=["unfinished"])])
     options, refused = core.options_for(d)

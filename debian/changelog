@@ -4,6 +4,8 @@ calamares-settings-raye (4.0.1) resolute; urgency=medium
     end. A damaged stick is refused, also when it is slow.
   * A Windows encrypted with BitLocker is said in large, and the question
     before erasing says that its files are lost for good.
+  * A healthy disk with Windows is always offered. Setup sometimes said that
+    the disk was in use.
 
  -- techoraye <techoraye@users.noreply.github.com>  Sun, 27 Dec 2026 11:03:02 +0000
 

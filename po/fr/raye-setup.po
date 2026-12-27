@@ -369,10 +369,15 @@ msgctxt "words:beforeTitleDisk"
 msgid "Before you install"
 msgstr "Avant d'installer"
 
+#. bitlockerTitle
+msgctxt "words:bitlockerTitle"
+msgid "Windows is encrypted (BitLocker)"
+msgstr "Windows est chiffré (BitLocker)"
+
 #. bitlocker
 msgctxt "words:bitlocker"
-msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again."
-msgstr "Windows est chiffré (BitLocker), Raye ne peut donc pas faire de place à côté. Dans Windows, cherchez BitLocker dans le menu Démarrer, désactivez-le et attendez la fin. Maintenez ensuite Maj en choisissant Arrêter, puis redémarrez depuis la clé USB."
+msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again. Already turned it off? Windows may still be decrypting. Wait until it says it has finished."
+msgstr "Windows est chiffré (BitLocker), Raye ne peut donc pas faire de place à côté. Dans Windows, cherchez BitLocker dans le menu Démarrer, désactivez-le et attendez la fin. Maintenez ensuite Maj en choisissant Arrêter, puis redémarrez depuis la clé USB. Déjà désactivé ? Windows est peut-être encore en train de déchiffrer. Attendez qu'il indique que c'est terminé."
 
 #. hibernated
 msgctxt "words:hibernated"
@@ -864,6 +869,11 @@ msgstr "Effacer ce disque ?"
 msgctxt "words:confirmEraseText"
 msgid "Everything on %1 will be deleted: files, apps, settings and any other system on it. This can't be undone."
 msgstr "Tout ce qui se trouve sur %1 sera supprimé : fichiers, applis, paramètres et tout autre système. Impossible de revenir en arrière."
+
+#. confirmEraseBitlocker
+msgctxt "words:confirmEraseBitlocker"
+msgid "Files on it are encrypted with BitLocker. Raye can't read or save them, and they can't be recovered after this. Copy what you need in Windows first."
+msgstr "Des fichiers y sont chiffrés avec BitLocker. Raye ne peut ni les lire ni les sauvegarder, et ils seront irrécupérables ensuite. Copiez d'abord ce dont vous avez besoin depuis Windows."
 
 #. confirmErase
 msgctxt "words:confirmErase"
@@ -1568,6 +1578,11 @@ msgstr "Préparation"
 msgctxt "words:installStepOf"
 msgid "Step %1 of %2"
 msgstr "Étape %1 sur %2"
+
+#. installCheck
+msgctxt "words:installCheck"
+msgid "Checking the USB stick"
+msgstr "Vérification de la clé USB"
 
 #. installDisk
 msgctxt "words:installDisk"

@@ -440,11 +440,16 @@ msgctxt "words:beforeTitleDisk"
 msgid "Before you install"
 msgstr "Telepítés előtt"
 
+#. bitlockerTitle
+msgctxt "words:bitlockerTitle"
+msgid "Windows is encrypted (BitLocker)"
+msgstr "A Windows titkosított (BitLocker)"
+
 # Machine translation (2026-12), please review.
 #. bitlocker
 msgctxt "words:bitlocker"
-msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again."
-msgstr "A Windows titkosítva van (BitLocker), ezért a Raye nem tud helyet csinálni mellette. A Windowsban keressen rá a BitLockerre a Start menüben, kapcsolja ki, és várja meg, amíg befejeződik. Ezután a Shift lenyomva tartása mellett válassza a Leállítás lehetőséget, majd indítsa a gépet újra az USB-kulcsról."
+msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again. Already turned it off? Windows may still be decrypting. Wait until it says it has finished."
+msgstr "A Windows titkosítva van (BitLocker), ezért a Raye nem tud helyet csinálni mellette. A Windowsban keressen rá a BitLockerre a Start menüben, kapcsolja ki, és várja meg, amíg befejeződik. Ezután a Shift lenyomva tartása mellett válassza a Leállítás lehetőséget, majd indítsa a gépet újra az USB-kulcsról. Már kikapcsolta? Lehet, hogy a Windows még a visszafejtést végzi. Várja meg, amíg jelzi, hogy befejeződött."
 
 # Machine translation (2026-12), please review.
 #. hibernated
@@ -1008,6 +1013,11 @@ msgstr "Törli ezt a lemezt?"
 msgctxt "words:confirmEraseText"
 msgid "Everything on %1 will be deleted: files, apps, settings and any other system on it. This can't be undone."
 msgstr "A(z) %1 teljes tartalma törlődik: fájlok, alkalmazások, beállítások és minden más rajta lévő rendszer. Ez nem vonható vissza."
+
+#. confirmEraseBitlocker
+msgctxt "words:confirmEraseBitlocker"
+msgid "Files on it are encrypted with BitLocker. Raye can't read or save them, and they can't be recovered after this. Copy what you need in Windows first."
+msgstr "BitLockerrel titkosított fájlok vannak rajta. A Raye nem tudja beolvasni vagy elmenteni őket, és ezután nem lehet őket visszaállítani. Előbb másolja ki a Windowsban, amire szüksége van."
 
 # Machine translation (2026-12), please review.
 #. confirmErase
@@ -1847,6 +1857,11 @@ msgstr "Előkészítés"
 msgctxt "words:installStepOf"
 msgid "Step %1 of %2"
 msgstr "%1. lépés / %2"
+
+#. installCheck
+msgctxt "words:installCheck"
+msgid "Checking the USB stick"
+msgstr "Az USB-meghajtó ellenőrzése"
 
 # Machine translation (2026-12), please review.
 #. installDisk

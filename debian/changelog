@@ -1,3 +1,12 @@
+calamares-settings-raye (4.0.1) resolute; urgency=medium
+
+  * Setup changes nothing on the disk before the USB stick is checked to the
+    end. A damaged stick is refused, also when it is slow.
+  * A Windows encrypted with BitLocker is said in large, and the question
+    before erasing says that its files are lost for good.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Sun, 27 Dec 2026 11:03:02 +0000
+
 calamares-settings-raye (4.0.0) resolute; urgency=medium
 
   * Raye 4.0. The same as 4.0.0~dev7; Setup says Raye Linux 4.0 (Moonbow).

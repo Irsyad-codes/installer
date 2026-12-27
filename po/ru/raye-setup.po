@@ -440,11 +440,16 @@ msgctxt "words:beforeTitleDisk"
 msgid "Before you install"
 msgstr "Перед установкой"
 
+#. bitlockerTitle
+msgctxt "words:bitlockerTitle"
+msgid "Windows is encrypted (BitLocker)"
+msgstr "Windows зашифрована (BitLocker)"
+
 # Machine translation (2026-12), please review.
 #. bitlocker
 msgctxt "words:bitlocker"
-msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again."
-msgstr "Windows зашифрована (BitLocker), поэтому Raye не может освободить место рядом. В Windows найдите BitLocker в меню «Пуск», отключите его и дождитесь завершения. Затем, удерживая Shift, выберите «Завершение работы» и снова запустите ПК с USB-накопителя."
+msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again. Already turned it off? Windows may still be decrypting. Wait until it says it has finished."
+msgstr "Windows зашифрована (BitLocker), поэтому Raye не может освободить место рядом. В Windows найдите BitLocker в меню «Пуск», отключите его и дождитесь завершения. Затем, удерживая Shift, выберите «Завершение работы» и снова запустите ПК с USB-накопителя. Уже отключили? Возможно, Windows ещё расшифровывает диск. Дождитесь сообщения, что всё готово."
 
 # Machine translation (2026-12), please review.
 #. hibernated
@@ -1008,6 +1013,11 @@ msgstr "Очистить этот диск?"
 msgctxt "words:confirmEraseText"
 msgid "Everything on %1 will be deleted: files, apps, settings and any other system on it. This can't be undone."
 msgstr "Всё на %1 будет удалено: файлы, приложения, настройки и любые другие системы. Это действие нельзя отменить."
+
+#. confirmEraseBitlocker
+msgctxt "words:confirmEraseBitlocker"
+msgid "Files on it are encrypted with BitLocker. Raye can't read or save them, and they can't be recovered after this. Copy what you need in Windows first."
+msgstr "Там есть файлы, зашифрованные BitLocker. Raye не может их прочитать или сохранить, и после этого их нельзя будет восстановить. Сначала скопируйте нужное в Windows."
 
 # Machine translation (2026-12), please review.
 #. confirmErase
@@ -1847,6 +1857,11 @@ msgstr "Подготовка"
 msgctxt "words:installStepOf"
 msgid "Step %1 of %2"
 msgstr "Шаг %1 из %2"
+
+#. installCheck
+msgctxt "words:installCheck"
+msgid "Checking the USB stick"
+msgstr "Проверка USB-накопителя"
 
 # Machine translation (2026-12), please review.
 #. installDisk

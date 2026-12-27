@@ -69,9 +69,10 @@ LINUX_ROOM = 10 * GIB
 # volumes Raye never makes smaller, and the finding that says why
 NEVER_SHRUNK = {"xfs": "xfs", "crypto_LUKS": "encrypted", "LVM2_member": "lvm"}
 
-# what raye-preflight says about a volume ntfsresize would refuse
 # no Windows fits in less
 WINDOWS_SMALLEST = 10 * GIB
+
+# what raye-preflight says about a volume ntfsresize would refuse
 SHRINK_BLOCKERS = {"bitlocker", "hibernated", "ntfs-dirty", "ntfs-check",
                    "ntfs-busy", "ntfs-unknown",
                    # another Linux: not shut down cleanly, spread over

@@ -17,6 +17,7 @@ import re
 import stat
 import subprocess
 import sys
+import time
 
 import libcalamares
 
@@ -26,6 +27,7 @@ sys.dont_write_bytecode = True
 
 import rayedisk_extras as extras
 import rayedisk_keep as keep
+import rayedisk_stick as stick
 from rayedisk_apply import BACKUP_DIR, CommandFailed, Writer, write_private
 from rayedisk_core import Refused, plan
 from rayedisk_finish import keep_storage
@@ -39,9 +41,14 @@ CHOICES = os.path.join(ANSWERS, "choices")
 ANSWER_LIMIT = 16 * 1024
 # raye-media-check's verdict on the stick
 MEDIA = os.path.join(ANSWERS, "media")
+# raye-setup-run: the person quit, the PC is about to restart
+LEAVING = os.path.join(ANSWERS, "leaving")
+# the top bar looks once a second whether Setup may still be left
+LAST_WORD = 3
 
 TEXT = {
     "en": {"bad-stick": "The USB stick is damaged: its files don't match the original.",
+           "unchecked-stick": "Raye couldn't finish checking the USB stick. Start Setup again, or write the stick again.",
            "name": "Getting the disk ready",
            "title": "Raye couldn't get the disk ready",
            "untouched": "Nothing on the disk was changed.",
@@ -75,6 +82,7 @@ TEXT = {
            "keep-copy": "Raye couldn't copy all of your files, so it stopped before deleting anything. The other system is still there, only smaller.",
            "failed": "A disk command failed:"},
     "fr": {"bad-stick": "La clé USB est abîmée\u00a0: ses fichiers ne correspondent pas à l'original.",
+           "unchecked-stick": "Raye n'a pas pu finir de vérifier la clé USB. Relancez l'installation, ou écrivez la clé de nouveau.",
            "name": "Préparation du disque",
            "title": "Raye n'a pas pu préparer le disque",
            "untouched": "Rien n'a été modifié sur le disque.",
@@ -109,6 +117,7 @@ TEXT = {
            "failed": "Une commande de disque a échoué :"},
 }
 TEXT["es"] = {"bad-stick": "La memoria USB está dañada: sus archivos no coinciden con el original.",
+              "unchecked-stick": "Raye no pudo terminar de comprobar la memoria USB. Vuelve a iniciar la instalación o graba de nuevo la memoria.",
               "name": "Preparando el disco",
               "title": "Raye no pudo preparar el disco",
               "untouched": "No se cambió nada en el disco.",
@@ -142,6 +151,7 @@ TEXT["es"] = {"bad-stick": "La memoria USB está dañada: sus archivos no coinci
               "keep-copy": "Raye no pudo copiar todos tus archivos, así que se detuvo antes de eliminar nada. El otro sistema sigue ahí, solo que más pequeño.",
               "failed": "Falló un comando de disco:"}
 TEXT["de"] = {"bad-stick": "Der USB-Stick ist beschädigt: Seine Dateien stimmen nicht mit dem Original überein.",
+              "unchecked-stick": "Raye konnte die Prüfung des USB-Sticks nicht abschließen. Starten Sie die Installation erneut oder beschreiben Sie den Stick noch einmal.",
               "name": "Datenträger wird vorbereitet",
               "title": "Raye konnte den Datenträger nicht vorbereiten",
               "untouched": "Auf dem Datenträger wurde nichts geändert.",
@@ -175,6 +185,7 @@ TEXT["de"] = {"bad-stick": "Der USB-Stick ist beschädigt: Seine Dateien stimmen
               "keep-copy": "Raye konnte nicht alle Ihre Dateien kopieren und hat daher angehalten, bevor etwas gelöscht wurde. Das andere System ist noch vorhanden, nur kleiner.",
               "failed": "Ein Datenträgerbefehl ist fehlgeschlagen:"}
 TEXT["pt_BR"] = {"bad-stick": "O pen drive está danificado: os arquivos não correspondem ao original.",
+                 "unchecked-stick": "O Raye não conseguiu terminar de verificar o pen drive. Inicie a instalação de novo ou grave o pen drive outra vez.",
                  "name": "Preparando o disco",
                  "title": "O Raye não conseguiu preparar o disco",
                  "untouched": "Nada foi alterado no disco.",
@@ -208,6 +219,7 @@ TEXT["pt_BR"] = {"bad-stick": "O pen drive está danificado: os arquivos não co
                  "keep-copy": "O Raye não conseguiu copiar todos os seus arquivos, então parou antes de excluir qualquer coisa. O outro sistema continua lá, só que menor.",
                  "failed": "Um comando de disco falhou:"}
 TEXT["it"] = {"bad-stick": "La chiavetta USB è danneggiata: i suoi file non corrispondono all'originale.",
+              "unchecked-stick": "Raye non è riuscito a completare il controllo della chiavetta USB. Riavvia l'installazione o riscrivi la chiavetta.",
               "name": "Preparazione del disco",
               "title": "Raye non è riuscito a preparare il disco",
               "untouched": "Sul disco non è stato modificato nulla.",
@@ -242,6 +254,7 @@ TEXT["it"] = {"bad-stick": "La chiavetta USB è danneggiata: i suoi file non cor
               "failed": "Un comando del disco non è riuscito:"}
 TEXT["uk"] = {
               "bad-stick": "USB-накопичувач пошкоджено: його файли не збігаються з оригіналом.",
+              "unchecked-stick": "Raye не зміг завершити перевірку USB-накопичувача. Запустіть встановлення ще раз або запишіть накопичувач наново.",
               "name": "Підготовка диска",
               "title": "Raye не вдалося підготувати диск",
               "untouched": "На диску нічого не змінено.",
@@ -278,6 +291,7 @@ TEXT["uk"] = {
 # Machine translation (2026-12), please review.
 TEXT["ru"] = {
     "bad-stick": "USB-накопитель повреждён: его файлы не совпадают с оригиналом.",
+    "unchecked-stick": "Raye не смогла завершить проверку USB-накопителя. Запустите установку ещё раз или запишите накопитель заново.",
               "name": "Подготовка диска",
     "title": "Raye не удалось подготовить диск",
     "untouched": "На диске ничего не изменено.",
@@ -313,6 +327,7 @@ TEXT["ru"] = {
 }
 TEXT["hu"] = {
     "bad-stick": "Az USB-kulcs sérült: a fájljai nem egyeznek az eredetivel.",
+    "unchecked-stick": "A Raye nem tudta befejezni az USB-meghajtó ellenőrzését. Indítsa újra a telepítőt, vagy írja meg újra a meghajtót.",
               "name": "A lemez előkészítése",
     "title": "A Raye nem tudta előkészíteni a lemezt",
     "untouched": "A lemezen semmi sem változott.",
@@ -454,12 +469,21 @@ def save_wifi(disk, kept):
         libcalamares.utils.warning(f"rayedisk: Wi-Fi networks not kept: {no}")
 
 
-def stick_is_bad():
+def stick_verdict():
+    """Waits for it; the pages say so meanwhile, and let the person quit."""
+    storage = libcalamares.globalstorage
+    storage.insert("rayeStickWait", True)
+    began = time.monotonic()
     try:
-        with open(MEDIA, encoding="utf-8", errors="replace") as f:
-            return "state=bad" in f.read(4096).split()
-    except OSError:
-        return False
+        found = stick.verdict(MEDIA, LEAVING)
+    finally:
+        storage.insert("rayeStickWait", False)
+    if time.monotonic() - began >= 1:
+        # "Quit Setup?" may be open still: a restart pressed now counts
+        time.sleep(LAST_WORD)
+        if os.path.exists(LEAVING):
+            return "left"
+    return found
 
 
 # what a command says when the disk itself gives up
@@ -477,7 +501,11 @@ def run():
     words = TEXT[chosen_lang()]
     answer = read_answer()
     passphrase = take_passphrase()
-    if stick_is_bad():
+    checked = stick_verdict()
+    if checked in ("none", "left"):
+        libcalamares.utils.warning(f"rayedisk: refused: stick not checked: {checked}")
+        return failure(words, Refused("unchecked-stick"), "SETUP-UNTOUCHED")
+    if checked == "bad":
         libcalamares.utils.warning("rayedisk: refused: bad stick")
         return (words["title"], words["bad-stick"] + " " + words["untouched"] + "\nCOPY-STICK\nSETUP-UNTOUCHED")
     if not answer.get("encrypt"):

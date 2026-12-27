@@ -13,6 +13,7 @@ import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
 import QtQuick.Effects
+import io.calamares.core 1.0
 import org.raye.setup
 
 import "strings.js" as S
@@ -24,7 +25,7 @@ Item {
     readonly property string lang: { activatedInCalamares; return S.current(Qt.locale()) }
     // the screen reader has nothing to follow here: say each step
     function tell(words) { heading.Accessible.announce(words, Accessible.Polite) }
-    onStageChanged: if (activatedInCalamares && stage !== "") tell(S.t(lang, stage))
+    onShownChanged: if (activatedInCalamares && shown !== "") tell(S.t(lang, shown))
     Timer {
         interval: 400
         running: show.activatedInCalamares
@@ -36,7 +37,10 @@ Item {
     // path, no XHR permission -- that Raye was partitioning, for the whole
     // install. An unknown stage says "Getting ready" and carries no number.
     property string stage: ""
-    readonly property var position: S.installStep(stage)
+    // the disk step still waits for raye-media-check: nothing is written yet
+    property bool checking: false
+    readonly property string shown: checking ? "installCheck" : stage
+    readonly property var position: S.installStep(shown)
     property string details: ""
     property bool detailsOpen: false
     readonly property alias daemonBridge: daemonBridge
@@ -92,7 +96,10 @@ Item {
         interval: 1500
         repeat: true
         running: show.activatedInCalamares
-        onTriggered: show.readLog()
+        onTriggered: {
+            show.checking = Global.value("rayeStickWait") === true
+            show.readLog()
+        }
     }
 
     SetupBackground {
@@ -210,8 +217,8 @@ Item {
                     Text {
                         text: daemonBridge.daemonAvailable && daemonBridge.installStageMessage !== ""
                               ? daemonBridge.installStageMessage
-                              : (show.stage === "" ? S.t(show.lang, "installStarting")
-                                                   : S.t(show.lang, show.stage))
+                              : (show.shown === "" ? S.t(show.lang, "installStarting")
+                                                   : S.t(show.lang, show.shown))
                         font: Theme.bodyStrong
                         color: Theme.textPrimary
                     }

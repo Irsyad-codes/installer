@@ -145,6 +145,38 @@ Item {
             compare(heard, 1)
         }
 
+        // while the disk step waits for the stick's check nothing is written
+        function test_setup_can_be_left_only_while_the_stick_is_checked() {
+            const made = Qt.createComponent("../../etc/calamares/branding/raye/calamares-sidebar.qml")
+            const before = ViewManager.currentStepIndex
+            ViewManager.currentStepIndex = S.steps.indexOf("installing")
+            const bar = made.createObject(root, { width: 1280 })
+            const box = Array.from(bar.data).find(item => item.title === t("quitTitle"))
+            verify(!bar.closable)
+            Global.values = { rayeStickWait: true }
+            tryVerify(() => bar.closable, 3000)
+            box.ask()
+            tryVerify(() => box.visible)
+            Global.values = { rayeStickWait: false }
+            tryVerify(() => !bar.closable, 3000)
+            tryVerify(() => !box.visible, 3000)
+            bar.destroy()
+            ViewManager.currentStepIndex = before
+        }
+        // the page of the install says what it waits for, without a number
+        function test_the_installing_page_says_that_the_stick_is_checked() {
+            const made = Qt.createComponent("../../etc/calamares/branding/raye/show.qml")
+            compare(made.status, Component.Ready, made.errorString())
+            const show = made.createObject(root, { width: 1280, height: 700 })
+            Global.values = { rayeStickWait: true }
+            show.activatedInCalamares = true
+            tryCompare(show, "shown", "installCheck", 3000)
+            compare(show.position.step, 0)
+            Global.values = {}
+            tryVerify(() => show.shown !== "installCheck", 3000)
+            show.destroy()
+        }
+
         function test_a_stick_taken_out_opens_a_box_that_stays() {
             const made = Qt.createComponent("../../etc/calamares/branding/raye/calamares-sidebar.qml")
             compare(made.status, Component.Ready, made.errorString())

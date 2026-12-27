@@ -32,7 +32,6 @@ IMAGE = "/cdrom/casper/filesystem.squashfs"
 IMAGE_SIZE = "/cdrom/casper/filesystem.size"
 CHOICES = "/run/raye-setup/choices"
 MEDIA = "/run/raye-setup/media"
-CHECKER = "/usr/libexec/raye-media-check"
 KMSG = "/dev/kmsg"
 UNFINISHED = ".raye-unfinished"
 # what the steps after the copy write: initramfs, language packs, drivers
@@ -297,6 +296,4 @@ def run():
             pass
     except OSError as error:
         libcalamares.utils.warning(f"rayecopy: no mark: {error}")
-    # the copy reads the same stick, and says so itself when it can't
-    subprocess.run(["pkill", "-TERM", "-f", CHECKER], capture_output=True)
     return copy(root, total)

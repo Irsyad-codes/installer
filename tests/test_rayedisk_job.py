@@ -132,6 +132,9 @@ def job(monkeypatch, tmp_path):
     monkeypatch.setattr(module, "ANSWER", str(tmp_path / "answer-disk"))
     monkeypatch.setattr(module, "PASSPHRASE", str(tmp_path / "answer-disk-passphrase"))
     monkeypatch.setattr(module, "CHOICES", str(tmp_path / "choices"))
+    monkeypatch.setattr(module, "MEDIA", str(tmp_path / "media"))
+    monkeypatch.setattr(module, "LEAVING", str(tmp_path / "leaving"))
+    (tmp_path / "media").write_text("state=good\n")
     module.stored = stored
     module.folder = tmp_path
     return module
@@ -143,7 +146,7 @@ def test_no_answer_stops_the_install_before_any_write(job, monkeypatch):
     monkeypatch.setattr(job, "read_machine", lambda look=False: ("efi", []))
     title, text = job.run()
     assert text.split("\n") == [job.TEXT["en"]["no-choice"], "SETUP-REFUSED", "SETUP-UNTOUCHED"]
-    assert writes == [] and job.stored == {}
+    assert writes == [] and set(job.stored) <= {"rayeStickWait"}
 
 
 def test_a_damaged_stick_stops_the_install_before_any_write(job, monkeypatch, tmp_path):

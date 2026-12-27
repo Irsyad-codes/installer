@@ -143,6 +143,9 @@ read_disks() {
 }
 read_disks 9>&- &
 check_media() {
+    # one that still reads goes on
+    [ -n "${checker:-}" ] && kill -0 "$checker" 2>/dev/null && return
+    rm -f "$dir/media"
     # not the lock (9): a check still reading would keep the next Setup away
     /usr/libexec/raye-media-check "$dir/media" >/dev/null 2>&1 9>&- &
     checker=$!
@@ -152,7 +155,7 @@ check_media
 read_again() {
     rm -f "$dir/disks.json"
     read_disks 9>&- &
-    # the copy stopped the check; a stick found bad stays bad
+    # a stick found bad stays bad
     grep -qs '^state=bad' "$dir/media" || check_media
 }
 # not the lock (9) either
@@ -234,7 +237,7 @@ serve() {
                 printf 'state=cancelled\n' >/run/raye-setup/account-status
                 ;;
             close)
-                [ "$desktop" = 1 ] && sudo -n pkill -TERM -x calamares
+                [ "$desktop" = 1 ] && touch "$dir/leaving" && sudo -n pkill -TERM -x calamares
                 ;;
             again)
                 # Setup goes first: it still holds the new system's folders
@@ -247,6 +250,8 @@ serve() {
                 mv -f "$dir/savelog.tmp" "$dir/savelog"
                 ;;
             power)
+                # the disk step may be waiting: it writes nothing any more
+                touch "$dir/leaving"
                 case $a in
                     restart) sudo -n systemctl --no-wall reboot ;;
                     poweroff) sudo -n systemctl --no-wall poweroff ;;
@@ -285,6 +290,7 @@ trap 'exit 130' INT TERM HUP
 quick=0
 while :; do
     sudo -n /usr/libexec/raye-setup-private prepare
+    rm -f "$dir/leaving"
     started=$(date +%s)
     sudo -n --preserve-env=DISPLAY,XAUTHORITY,WAYLAND_DISPLAY,XDG_RUNTIME_DIR,XDG_SESSION_TYPE,XDG_CURRENT_DESKTOP,QT_QPA_PLATFORM,QT_QUICK_BACKEND,QT_ACCESSIBILITY,AT_SPI_BUS_ADDRESS,QML_XHR_ALLOW_FILE_READ,QML_XHR_ALLOW_FILE_WRITE,LANG,LANGUAGE,XCURSOR_THEME,XCURSOR_SIZE \
         calamares

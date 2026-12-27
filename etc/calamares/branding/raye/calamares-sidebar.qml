@@ -33,7 +33,10 @@ Rectangle {
     readonly property int cardLeft: Math.round((width - cardWidth) / 2)
     readonly property int stage: S.stageOf(step)
     // Calamares' own Cancel is off (settings.conf): this button is the way out
-    readonly property bool closable: S.steps[step] !== "installing" && S.steps[step] !== "done"
+    // nothing is written while the disk step waits for the stick's check
+    property bool checking: false
+    readonly property bool closable: (S.steps[step] !== "installing" || checking) && S.steps[step] !== "done"
+    onClosableChanged: if (!closable) quitBox.hide()
     // started by raye-install from a desktop rather than the stick's session
     property bool fromDesktop: false
     Component.onCompleted: {
@@ -246,10 +249,13 @@ Rectangle {
         interval: 1000
         repeat: true
         running: !stickBox.visible
-        onTriggered: Requests.read("stick", text => {
-            if (text.trim() === "gone" && !stickBox.visible)
-                stickBox.ask()
-        })
+        onTriggered: {
+            bar.checking = Global.value("rayeStickWait") === true
+            Requests.read("stick", text => {
+                if (text.trim() === "gone" && !stickBox.visible)
+                    stickBox.ask()
+            })
+        }
     }
     Overlay {
         id: stickBox

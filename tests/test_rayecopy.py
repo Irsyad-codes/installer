@@ -107,7 +107,6 @@ def job(monkeypatch, tmp_path):
     for name in ("CHOICES", "MEDIA", "IMAGE_SIZE", "IMAGE"):
         monkeypatch.setattr(module, name, str(tmp_path / name))
     monkeypatch.setattr(module.os.path, "ismount", lambda p: True)
-    monkeypatch.setattr(module, "CHECKER", "raye-media-check-of-no-one")
     (tmp_path / "root").mkdir()
     module.home = tmp_path
     return module
@@ -288,11 +287,10 @@ def test_without_checksums_nothing_is_claimed(tmp_path):
     assert load_script("raye-media-check").check(tmp_path, rest=lambda s: None) == "state=unknown"
 
 
-def test_the_check_runs_in_the_background_and_stops_for_the_copy():
+def test_the_check_runs_in_the_background():
     run = (REPO / "usr/libexec/raye-setup-run").read_text()
     # without the lock of this Setup, or quitting and starting again does nothing
     assert '/usr/libexec/raye-media-check "$dir/media" >/dev/null 2>&1 9>&- &' in run
-    assert '"pkill", "-TERM", "-f", CHECKER' in (MODULE / "main.py").read_text()
 
 
 # ------------------------------------------------------------- saving the log

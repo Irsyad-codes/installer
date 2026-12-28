@@ -17,7 +17,7 @@ msgstr "Запишите ключ восстановления"
 #. why
 msgctxt "words:why"
 msgid "Your disk is encrypted. If you forget its password or move the disk to another PC, this key is the only way to open it. Keep it somewhere other than this PC."
-msgstr "Ваш диск зашифрован. Если вы забудете его пароль или перенесёте диск на другой ПК, этот ключ — единственный способ открыть его. Храните его не на этом ПК."
+msgstr "Ваш диск зашифрован. Если вы забудете пароль или перенесёте диск на другой ПК, этот ключ — единственный способ получить к нему доступ. Храните его отдельно от этого ПК."
 
 #. copy
 msgctxt "words:copy"
@@ -67,7 +67,7 @@ msgstr "Настройка этого ПК"
 #. sheetBody
 msgctxt "welcomeWords:sheetBody"
 msgid "Everything here is also in Settings. You can close this page and do it later."
-msgstr "Всё это есть и в Параметрах. Вы можете закрыть эту страницу и сделать это позже."
+msgstr "Всё это есть и в разделе «Параметры». Эту страницу можно закрыть и вернуться к настройке позже."
 
 #. lookHeading
 msgctxt "welcomeWords:lookHeading"
@@ -82,7 +82,7 @@ msgstr "Например, для вашей видеокарты"
 #. updatesLine
 msgctxt "welcomeWords:updatesLine"
 msgid "Fixes that came out after your copy of Raye"
-msgstr "Исправления, вышедшие после вашей копии Raye"
+msgstr "Исправления, вышедшие после выпуска вашей версии Raye"
 
 #. appsLine
 msgctxt "welcomeWords:appsLine"
@@ -92,7 +92,7 @@ msgstr "Браузеры, игры, офис и музыка"
 #. accountLine
 msgctxt "welcomeWords:accountLine"
 msgid "Optional, to use your settings on another PC"
-msgstr "Необязательно, чтобы иметь свои настройки на другом ПК"
+msgstr "Необязательно — для использования ваших настроек на другом ПК"
 
 #. closeWelcome
 msgctxt "welcomeWords:closeWelcome"
@@ -117,7 +117,7 @@ msgstr "Обновления"
 #. appsHeading
 msgctxt "welcomeWords:appsHeading"
 msgid "Apps"
-msgstr "Программы"
+msgstr "Приложения"
 
 #. accountHeading
 msgctxt "welcomeWords:accountHeading"
@@ -134,7 +134,6 @@ msgctxt "welcomeWords:lookTen"
 msgid "Square tiles, Start on the left"
 msgstr "Квадратные плитки, «Пуск» слева"
 
-# Machine translation (2026-12), please review.
 #. lookSeven
 msgctxt "welcomeWords:lookSeven"
 msgid "Glass windows, round Start button"
@@ -143,22 +142,22 @@ msgstr "Окна с эффектом стекла, круглая кнопка �
 #. helpDiscord
 msgctxt "welcomeWords:helpDiscord"
 msgid "Join the Raye Discord"
-msgstr "Присоединиться к Discord Raye"
+msgstr "Присоединиться к серверу Raye в Discord"
 
 #. helpHandbook
 msgctxt "welcomeWords:helpHandbook"
 msgid "Read the handbook"
-msgstr "Читать справочник"
+msgstr "Открыть руководство"
 
 #. openSettings
 msgctxt "welcomeWords:openSettings"
 msgid "Open Settings"
-msgstr "Открыть Параметры"
+msgstr "Открыть «Параметры»"
 
 #. openStore
 msgctxt "welcomeWords:openStore"
 msgid "Open the Store"
-msgstr "Открыть Магазин"
+msgstr "Открыть «Магазин»"
 
 #. welcomeSaveError
 msgctxt "welcomeWords:welcomeSaveError"

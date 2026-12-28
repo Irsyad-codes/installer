@@ -37,7 +37,7 @@ msgstr "Зберегти копію…"
 #. savedBox
 msgctxt "words:savedBox"
 msgid "I saved my recovery key"
-msgstr "Я зберіг(ла) ключ відновлення"
+msgstr "Ключ відновлення збережено"
 
 #. done
 msgctxt "words:done"
@@ -67,7 +67,7 @@ msgstr "Налаштувати цей ПК"
 #. sheetBody
 msgctxt "welcomeWords:sheetBody"
 msgid "Everything here is also in Settings. You can close this page and do it later."
-msgstr "Усе це є також у Параметрах. Ви можете закрити цю сторінку й зробити це пізніше."
+msgstr "Усе це також є в Параметрах. Ви можете закрити цю сторінку й повернутися до налаштування пізніше."
 
 #. lookHeading
 msgctxt "welcomeWords:lookHeading"
@@ -82,7 +82,7 @@ msgstr "Наприклад, для вашої відеокарти"
 #. updatesLine
 msgctxt "welcomeWords:updatesLine"
 msgid "Fixes that came out after your copy of Raye"
-msgstr "Виправлення, що вийшли після вашої копії Raye"
+msgstr "Виправлення, що вийшли після випуску вашої копії Raye"
 
 #. appsLine
 msgctxt "welcomeWords:appsLine"
@@ -92,7 +92,7 @@ msgstr "Браузери, ігри, офіс і музика"
 #. accountLine
 msgctxt "welcomeWords:accountLine"
 msgid "Optional, to use your settings on another PC"
-msgstr "Необов’язково, щоб мати свої налаштування на іншому ПК"
+msgstr "Необов’язково — щоб використовувати свої налаштування на іншому ПК"
 
 #. closeWelcome
 msgctxt "welcomeWords:closeWelcome"
@@ -134,7 +134,6 @@ msgctxt "welcomeWords:lookTen"
 msgid "Square tiles, Start on the left"
 msgstr "Квадратні плитки, «Пуск» ліворуч"
 
-# Machine translation (2026-12), please review.
 #. lookSeven
 msgctxt "welcomeWords:lookSeven"
 msgid "Glass windows, round Start button"
@@ -143,7 +142,7 @@ msgstr "Вікна з ефектом скла, кругла кнопка «Пу�
 #. helpDiscord
 msgctxt "welcomeWords:helpDiscord"
 msgid "Join the Raye Discord"
-msgstr "Приєднатися до Discord Raye"
+msgstr "Приєднатися до Raye у Discord"
 
 #. helpHandbook
 msgctxt "welcomeWords:helpHandbook"
@@ -163,9 +162,9 @@ msgstr "Відкрити Крамницю"
 #. welcomeSaveError
 msgctxt "welcomeWords:welcomeSaveError"
 msgid "Couldn’t save your progress. Please try again."
-msgstr "Не вдалося зберегти поступ. Спробуйте ще раз."
+msgstr "Не вдалося зберегти прогрес. Спробуйте ще раз."
 
 #. welcomeOpenError
 msgctxt "welcomeWords:welcomeOpenError"
 msgid "Couldn’t open that destination."
-msgstr "Не вдалося відкрити це призначення."
+msgstr "Не вдалося відкрити це розташування."

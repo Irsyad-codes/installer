@@ -32,7 +32,7 @@ msgstr "Як ви хочете входити?"
 #. signinText
 msgctxt "words:signinText"
 msgid "Your password always works, and changes to the system (sudo) still ask for it. A PIN is a quicker way to sign in and unlock this PC."
-msgstr "Ваш пароль працює завжди, і зміни в системі (sudo) так само його просять. PIN-код — швидший спосіб входити й розблоковувати цей ПК."
+msgstr "Ваш пароль працює завжди, і зміни в системі (sudo) так само запитують його. PIN-код — швидший спосіб входити й розблоковувати цей ПК."
 
 #. signinPassword
 msgctxt "words:signinPassword"
@@ -42,7 +42,7 @@ msgstr "Пароль"
 #. signinPasswordLine
 msgctxt "words:signinPasswordLine"
 msgid "Sign in with the password you just chose."
-msgstr "Входити з паролем, який ви щойно вибрали."
+msgstr "Входити за допомогою пароля, який ви щойно вибрали."
 
 #. signinPin
 msgctxt "words:signinPin"
@@ -87,7 +87,7 @@ msgstr "PIN-коди не збігаються."
 #. pinWallet
 msgctxt "words:pinWallet"
 msgid "Apps that keep passwords in KDE Wallet (Wi-Fi, browsers) ask for your password once after you sign in with a PIN."
-msgstr "Програми, що зберігають паролі в KDE Wallet (Wi-Fi, браузери), один раз попросять пароль після входу з PIN-кодом."
+msgstr "Програми, що зберігають паролі в KDE Wallet (Wi-Fi, браузери), один раз запитають пароль після входу за допомогою PIN-коду."
 
 #. questionsTitle
 msgctxt "words:questionsTitle"
@@ -97,7 +97,7 @@ msgstr "Створіть контрольні запитання"
 #. questionsText
 msgctxt "words:questionsText"
 msgid "If you forget your PIN or password, answer these on the sign-in or lock screen to set a new one. Pick questions only you can answer."
-msgstr "Якщо ви забудете PIN-код або пароль, дайте відповіді на екрані входу чи блокування, щоб задати новий. Виберіть запитання, на які можете відповісти лише ви."
+msgstr "Якщо ви забудете PIN-код або пароль, дайте відповіді на них на екрані входу чи блокування, щоб задати новий. Виберіть запитання, на які можете відповісти лише ви."
 
 #. questionLabel
 msgctxt "words:questionLabel"
@@ -117,7 +117,7 @@ msgstr "Виберіть три різні запитання."
 #. questionsNote
 msgctxt "words:questionsNote"
 msgid "Answers ignore capitals, accents and punctuation. Raye keeps only a scrambled check of them, never the text."
-msgstr "Відповіді не залежать від регістру, наголосів і розділових знаків. Raye зберігає лише зашифровану перевірку, ніколи не текст."
+msgstr "Регістр літер, діакритичні знаки та розділові знаки у відповідях не враховуються. Raye зберігає лише зашифроване значення для перевірки, а не сам текст."
 
 #. question_pet
 msgctxt "words:question_pet"
@@ -332,7 +332,7 @@ msgstr "Цей ПК не може запустити Raye"
 #. lowMemory
 msgctxt "words:lowMemory"
 msgid "This PC has less than 2 GB of memory. Raye installs and runs in light mode, but apps open slowly. 2 GB or more is better."
-msgstr "Цей ПК має менше 2 ГБ пам'яті. Raye встановлюється й працює в легкому режимі, але застосунки відкриваються повільно. Краще мати 2 ГБ або більше."
+msgstr "Цей ПК має менше 2 ГБ пам’яті. Raye встановлюється й працює в легкому режимі, але програми відкриваються повільно. Краще мати 2 ГБ або більше."
 
 #. notReadyLine
 msgctxt "words:notReadyLine"
@@ -377,22 +377,22 @@ msgstr "Windows зашифровано (BitLocker)"
 #. bitlocker
 msgctxt "words:bitlocker"
 msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again. Already turned it off? Windows may still be decrypting. Wait until it says it has finished."
-msgstr "Windows зашифровано (BitLocker), тому Raye не може звільнити місце поруч. У Windows знайдіть BitLocker у меню «Пуск», вимкніть його й дочекайтеся завершення. Потім, утримуючи Shift, виберіть «Завершити роботу» і знову запустіть ПК з USB-накопичувача. Уже вимкнули? Можливо, Windows ще розшифровує диск. Зачекайте, доки система повідомить, що завершила."
+msgstr "Windows зашифровано (BitLocker), тому Raye не може звільнити місце поруч. У Windows знайдіть BitLocker у меню «Пуск», вимкніть його й дочекайтеся завершення. Потім, утримуючи Shift, виберіть «Завершити роботу» і знову запустіть ПК з USB-накопичувача. Уже вимкнули? Можливо, Windows ще розшифровує диск. Зачекайте, доки система повідомить про завершення."
 
 #. hibernated
 msgctxt "words:hibernated"
 msgid "Windows isn't fully shut down, so Raye can't make room next to it. Start Windows, then hold Shift while you select Shut down in Start, and start from the USB stick again."
-msgstr "Windows не вимкнено повністю, тому Raye не може звільнити місце поруч. Запустіть Windows, утримуючи Shift, виберіть «Завершити роботу» в меню «Пуск» і знову запустіть ПК з USB-накопичувача."
+msgstr "Windows не вимкнено повністю, тому Raye не може звільнити місце поруч. Запустіть Windows, а потім, утримуючи Shift, виберіть «Завершити роботу» в меню «Пуск» і знову запустіть ПК з USB-накопичувача."
 
 #. ntfsDirty
 msgctxt "words:ntfsDirty"
 msgid "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back."
-msgstr "Windows було завершено некоректно, тому Raye не може звільнити місце поруч із нею. Запустіть Windows, вимкніть її через меню «Пуск» — не «Сон» і не «Перезавантаження» — і поверніться сюди."
+msgstr "Роботу Windows було завершено некоректно, тому Raye не може звільнити місце поруч. Запустіть Windows, вимкніть її через меню «Пуск» — не «Сон» і не «Перезавантаження» — і поверніться сюди."
 
 #. ntfsCheck
 msgctxt "words:ntfsCheck"
 msgid "Windows wants to check this disk first. Start Windows and let it finish. If no check starts, right-click the disk in File Explorer, open Properties, then Tools, and select Check. Then hold Shift while you select Shut down, and start from the USB stick again."
-msgstr "Windows хоче спершу перевірити цей диск. Запустіть Windows і дайте їй завершити. Якщо перевірка не почнеться, клацніть диск правою кнопкою в Провіднику, відкрийте «Властивості», потім «Знаряддя» і виберіть «Перевірити». Потім, утримуючи Shift, виберіть «Завершити роботу» і знову запустіть ПК з USB-накопичувача."
+msgstr "Windows хоче спершу перевірити цей диск. Запустіть Windows і дайте перевірці завершитися. Якщо перевірка не почнеться, клацніть диск правою кнопкою в Провіднику, відкрийте «Властивості», потім «Знаряддя» і виберіть «Перевірити». Потім, утримуючи Shift, виберіть «Завершити роботу» і знову запустіть ПК з USB-накопичувача."
 
 #. ntfsBusy
 msgctxt "words:ntfsBusy"
@@ -417,7 +417,7 @@ msgstr "Система Linux на цьому диску перебуває в р
 #. linuxCheck
 msgctxt "words:linuxCheck"
 msgid "%1 wasn't shut down properly, so Raye won't resize it. Start it, shut it down normally, then come back."
-msgstr "Систему %1 було завершено некоректно, тому Raye не змінюватиме її розмір. Запустіть її, вимкніть у звичайний спосіб і поверніться сюди."
+msgstr "Роботу %1 було завершено некоректно, тому Raye не змінюватиме її розмір. Запустіть її, вимкніть у звичайний спосіб і поверніться сюди."
 
 #. linuxUnknown
 msgctxt "words:linuxUnknown"
@@ -432,7 +432,7 @@ msgstr "%1 охоплює кілька дисків, тому Raye не може
 #. xfs
 msgctxt "words:xfs"
 msgid "%1 uses XFS, which can't be made smaller. You can still replace it or use free space."
-msgstr "%1 використовує XFS, яку неможливо зменшити. Ви все одно можете замінити її або використати вільне місце."
+msgstr "%1 використовує файлову систему XFS, розмір якої не можна зменшити. Ви все одно можете замінити цю систему або використати вільне місце."
 
 #. encrypted
 msgctxt "words:encrypted"
@@ -442,7 +442,7 @@ msgstr "%1 зашифровано, тому Raye не може зменшити 
 #. lvm
 msgctxt "words:lvm"
 msgid "%1 uses LVM, so Raye can't make it smaller. You can still replace it or use free space."
-msgstr "%1 використовує LVM, який Raye не може зменшити. Ви все одно можете замінити його або використати вільне місце."
+msgstr "%1 використовує LVM, який Raye не може зменшити. Ви все одно можете замінити цю систему або використати вільне місце."
 
 #. fullTable
 msgctxt "words:fullTable"
@@ -542,7 +542,7 @@ msgstr "Вилучити"
 #. switchHint
 msgctxt "words:switchHint"
 msgid "Switch layouts with Windows key + Space."
-msgstr "Перемикайте розкладки комбінацією клавіша Windows + Пробіл."
+msgstr "Перемикайте розкладки комбінацією клавіш Windows + Пробіл."
 
 #. tryKeyboard
 msgctxt "words:tryKeyboard"
@@ -762,12 +762,12 @@ msgstr "можливо, не всередині цього ПК"
 #. readyLose
 msgctxt "words:readyLose"
 msgid "Everything on %1 will be deleted."
-msgstr "Буде видалено все на цьому диску: %1."
+msgstr "Усе на %1 буде видалено."
 
 #. readyLosePart
 msgctxt "words:readyLosePart"
 msgid "%1 on %2 will be deleted."
-msgstr "Буде видалено: %1, на диску %2."
+msgstr "%1 на %2 буде видалено."
 
 #. readyUsbTick
 msgctxt "words:readyUsbTick"
@@ -807,7 +807,7 @@ msgstr "Raye не зміг його прочитати, тому не чіпат
 #. diskBlockedReadOnly
 msgctxt "words:diskBlockedReadOnly"
 msgid "it only allows reading, so Raye can't be installed on it. Some drives lock themselves when they wear out."
-msgstr "він дозволяє лише читання, тому Raye не можна на нього встановити. Деякі накопичувачі блокуються самі, коли зношуються."
+msgstr "він дозволяє лише читання, тому Raye не можна на нього встановити. Деякі накопичувачі самі блокують запис, коли зношуються."
 
 #. diskSize
 msgctxt "words:diskSize"
@@ -843,7 +843,7 @@ msgstr "%1 та ваші файли залишаться. Raye виділить 
 #. diskShrinkNote
 msgctxt "words:diskShrinkNote"
 msgid "Windows may check its disk the first time it starts afterwards. Let it finish."
-msgstr "Під час першого наступного запуску Windows може перевірити свій диск. Дайте їй завершити перевірку."
+msgstr "Під час першого запуску після цього Windows може перевірити свій диск. Дочекайтеся завершення перевірки."
 
 #. diskShrinkNoteLinux
 msgctxt "words:diskShrinkNoteLinux"
@@ -1158,7 +1158,7 @@ msgstr "Raye скопіює ці теки до вашого нового обл�
 #. confirmKeepHome
 msgctxt "words:confirmKeepHome"
 msgid "These folders move into your new account. The partition they're on stays as it is. %1 is deleted, with its apps and settings."
-msgstr "Ці теки перемістяться до вашого нового облікового запису. Розділ, на якому вони лежать, залишиться без змін. %1 буде видалено разом із програмами та налаштуваннями."
+msgstr "Ці теки перемістяться до вашого нового облікового запису. Розділ, на якому вони зберігаються, залишиться без змін. %1 буде видалено разом із програмами та налаштуваннями."
 
 #. confirmKeepSafe
 msgctxt "words:confirmKeepSafe"
@@ -1239,7 +1239,7 @@ msgstr "Увійдіть за допомогою облікового запис
 #. accountText
 msgctxt "words:accountText"
 msgid "Bring your settings, wallpaper, Store apps and security questions with you. You sign in on the account website, in your browser."
-msgstr "Перенесіть свої налаштування, шпалери, програми з Store і контрольні запитання. Ви входите на сайті облікового запису у своєму браузері."
+msgstr "Перенесіть свої налаштування, шпалери, програми з Крамниці та контрольні запитання. Ви входите на сайті облікового запису у своєму браузері."
 
 #. accountSignIn
 msgctxt "words:accountSignIn"
@@ -1324,7 +1324,7 @@ msgstr "Оберіть параметри конфіденційності дл�
 #. privacyText
 msgctxt "words:privacyText"
 msgid "Raye sends nothing about you: no ads, no tracking. You can change these at any time in Settings > Privacy & security."
-msgstr "Raye нічого про вас не надсилає: жодної реклами, жодного стеження. Ви можете змінити це будь-коли в Параметри > Конфіденційність і безпека."
+msgstr "Raye нічого про вас не надсилає: жодної реклами, жодного стеження. Ви можете змінити це будь-коли в розділі «Параметри > Конфіденційність і безпека»."
 
 #. location
 msgctxt "words:location"
@@ -1425,7 +1425,7 @@ msgstr "KDE Plasma (стандартна)"
 #. desktopStandardLine
 msgctxt "words:desktopStandardLine"
 msgid "KDE Plasma as KDE makes it: its own look, taskbar and shortcuts, on the same fast Raye system."
-msgstr "KDE Plasma такою, якою її робить KDE: власний вигляд, панель завдань і скорочення, на тій самій швидкій системі Raye."
+msgstr "KDE Plasma такою, якою її робить KDE: власний вигляд, панель завдань і комбінації клавіш, на тій самій швидкій системі Raye."
 
 #. desktopKeepRaye
 msgctxt "words:desktopKeepRaye"
@@ -1640,12 +1640,12 @@ msgstr "Отримуйте програми та ігри в один клік �
 #. tipFiles
 msgctxt "words:tipFiles"
 msgid "Your files have a home in Files, with Documents, Pictures and Downloads ready."
-msgstr "Ваші файли мають дім у «Файлах» — із готовими теками Документи, Зображення та Завантаження."
+msgstr "Усі ваші файли зібрано у «Файлах» — із готовими теками «Документи», «Зображення» та «Завантаження»."
 
 #. tipUpdate
 msgctxt "words:tipUpdate"
 msgid "Updates install while you work. Only the few that need a restart wait for one."
-msgstr "Оновлення встановлюються, поки ви працюєте. Лише ті нечисленні, яким потрібне перезавантаження, чекатимуть на нього."
+msgstr "Оновлення встановлюються, поки ви працюєте. Лише ті кілька, яким потрібне перезавантаження, чекатимуть на нього."
 
 #. doneTitle
 msgctxt "words:doneTitle"
@@ -1670,7 +1670,7 @@ msgstr "Останній крок після перезавантаження"
 #. doneKernelSteps
 msgctxt "words:doneKernelSteps"
 msgid "A blue screen shows for 10 seconds. Press any key, choose Enroll MOK, then Continue, then Yes, and type this code. This code works at that restart only: if you miss it, Raye starts as usual and shows a new code to use instead."
-msgstr "На 10 секунд з’явиться синій екран. Натисніть будь-яку клавішу, оберіть Enroll MOK, далі Continue, потім Yes і введіть цей код. Цей код діє лише для цього перезапуску: якщо пропустите, Raye запуститься як зазвичай і покаже новий код, який треба ввести замість нього."
+msgstr "На 10 секунд з’явиться синій екран. Натисніть будь-яку клавішу, оберіть Enroll MOK, далі Continue, потім Yes і введіть цей код. Цей код діє лише для цього перезапуску: якщо пропустите цей крок, Raye запуститься як зазвичай і покаже новий код."
 
 #. failedTitle
 msgctxt "words:failedTitle"
@@ -1720,7 +1720,7 @@ msgstr "Спробуйте ще раз. Якщо це повториться, в
 #. failedStart
 msgctxt "words:failedStart"
 msgid "Raye was copied, but this PC wouldn't be able to start it. Try again. If it happens again, restart from the USB stick and start Setup once more."
-msgstr "Raye скопійовано, але цей ПК не зможе її запустити. Спробуйте ще раз. Якщо це повториться, перезавантажте ПК з USB-накопичувача й почніть встановлення знову."
+msgstr "Raye скопійовано, але цей ПК не зможе запустити систему. Спробуйте ще раз. Якщо це повториться, перезавантажте ПК з USB-накопичувача й почніть встановлення знову."
 
 #. failedCode
 msgctxt "words:failedCode"
@@ -1750,7 +1750,7 @@ msgstr "Попереднє встановлення Raye на цьому ПК н
 #. rayeFiles
 msgctxt "words:rayeFiles"
 msgid "Files saved by an earlier install wait on this PC, in the partition named raye_files. Copy them to another disk before you erase the disk they are on."
-msgstr "На цьому ПК чекають файли, збережені попереднім встановленням, у розділі raye_files. Скопіюйте їх на інший диск, перш ніж стирати диск, на якому вони містяться."
+msgstr "У розділі raye_files на цьому ПК збереглися файли від попереднього встановлення. Скопіюйте їх на інший диск, перш ніж стирати диск, на якому вони містяться."
 
 #. confirmEraseFiles
 msgctxt "words:confirmEraseFiles"
@@ -1889,7 +1889,7 @@ msgstr "Виявлено 1 диск"
 #. diskCountMany
 msgctxt "words:diskCountMany"
 msgid "%1 drives detected"
-msgstr "Виявлено %1 дисків"
+msgstr "Виявлено дисків: %1"
 
 #. diskProbeSummaryTitle
 msgctxt "words:diskProbeSummaryTitle"
@@ -1905,7 +1905,7 @@ msgstr "%1 (%2 · %3)"
 #. diskProbePartitions
 msgctxt "words:diskProbePartitions"
 msgid "%1 partitions"
-msgstr "%1 розділів"
+msgstr "Розділів: %1"
 
 #. diskProbeOnePartition
 msgctxt "words:diskProbeOnePartition"

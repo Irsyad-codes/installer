@@ -1,0 +1,1911 @@
+# id translation of raye-setup.
+# This file is distributed under the same license as the Raye packages.
+msgid ""
+msgstr ""
+"Project-Id-Version: raye-setup\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. accountFailed
+msgctxt "words:accountFailed"
+msgid "Signing in didn't work. Try again, or sign in later from Settings."
+msgstr "Masuk tidak berhasil. Coba lagi, atau masuk nanti dari Pengaturan."
+
+#. accountSignedIn
+msgctxt "words:accountSignedIn"
+msgid "Signed in as %1."
+msgstr "Sudah masuk sebagai %1."
+
+#. accountWaiting
+msgctxt "words:accountWaiting"
+msgid "Finish signing in in your browser. This page waits for you."
+msgstr "Selesaikan proses masuk di browser Anda. Halaman ini akan menunggu."
+
+#. signinTitle
+msgctxt "words:signinTitle"
+msgid "How do you want to sign in?"
+msgstr "Bagaimana cara yang Anda inginkan untuk masuk?"
+
+#. signinText
+msgctxt "words:signinText"
+msgid "Your password always works, and changes to the system (sudo) still ask for it. A PIN is a quicker way to sign in and unlock this PC."
+msgstr "Kata sandi Anda selalu bisa digunakan, dan perubahan pada sistem (sudo) akan tetap memintanya. PIN hanyalah cara lebih cepat untuk masuk dan membuka komputer ini."
+
+#. signinPassword
+msgctxt "words:signinPassword"
+msgid "Password"
+msgstr "Kata sandi"
+
+#. signinPasswordLine
+msgctxt "words:signinPasswordLine"
+msgid "Sign in with the password you just chose."
+msgstr "Masuk dengan kata sandi yang Anda pilih."
+
+#. signinPin
+msgctxt "words:signinPin"
+msgid "PIN"
+msgstr "PIN"
+
+#. signinPinLine
+msgctxt "words:signinPinLine"
+msgid "Sign in and unlock with a short number. Your password still works."
+msgstr "Masuk dan buka komputer Anda dengan sebuah nomor singkat. Kata sandi Anda tetap bekerja."
+
+#. pin
+msgctxt "words:pin"
+msgid "PIN"
+msgstr "PIN"
+
+#. confirmPin
+msgctxt "words:confirmPin"
+msgid "Confirm the PIN"
+msgstr "Konfirmasi PIN Anda"
+
+#. pinLength
+msgctxt "words:pinLength"
+msgid "A PIN has 4 to 12 digits."
+msgstr "PIN harus berukuran 4 hingga 12 angka."
+
+#. pinDigits
+msgctxt "words:pinDigits"
+msgid "A PIN has digits only."
+msgstr "PIN hanya berisi angka."
+
+#. pinSimple
+msgctxt "words:pinSimple"
+msgid "That PIN is too easy to guess. Avoid repeated or consecutive digits."
+msgstr "PIN itu terlalu mudah ditebak. Hindari perulangan atau angka berurutan."
+
+#. pinsDiffer
+msgctxt "words:pinsDiffer"
+msgid "The two PINs don't match."
+msgstr "Kedua PIN tersebut tidak cocok."
+
+#. pinWallet
+msgctxt "words:pinWallet"
+msgid "Apps that keep passwords in KDE Wallet (Wi-Fi, browsers) ask for your password once after you sign in with a PIN."
+msgstr "Aplikasi yang menyimpan kata sandinya di KDE Wallet (Wi-Fi, browser) menanyakan kata sandi Anda setelah masuk dengan PIN."
+
+#. questionsTitle
+msgctxt "words:questionsTitle"
+msgid "Create security questions"
+msgstr "Buat pertanyaan keamanan"
+
+#. questionsText
+msgctxt "words:questionsText"
+msgid "If you forget your PIN or password, answer these on the sign-in or lock screen to set a new one. Pick questions only you can answer."
+msgstr "Jika Anda melupakan PIN atau kata sandi Anda, jawab tiga pertanyaan ini pada layar masuk atau layar kunci untuk membuat yang baru. Pilih pertanyaan yang hanya bisa dijawab oleh Anda."
+
+#. questionLabel
+msgctxt "words:questionLabel"
+msgid "Security question %1"
+msgstr "Pertanyaan keamanan %1"
+
+#. answerLabel
+msgctxt "words:answerLabel"
+msgid "Your answer"
+msgstr "Jawaban Anda"
+
+#. questionsSame
+msgctxt "words:questionsSame"
+msgid "Choose three different questions."
+msgstr "Pilih tiga pertanyaan berbeda."
+
+#. questionsNote
+msgctxt "words:questionsNote"
+msgid "Answers ignore capitals, accents and punctuation. Raye keeps only a scrambled check of them, never the text."
+msgstr "Jawaban mengabaikan huruf kapital, aksen dan tanda baca. Raye hanya menyimpan catatan acak dari itu, bukan teksnya."
+
+#. question_pet
+msgctxt "words:question_pet"
+msgid "What was the name of your first pet?"
+msgstr "Siapa nama peliharaan pertama Anda?"
+
+#. question_city
+msgctxt "words:question_city"
+msgid "In what city were you born?"
+msgstr "Di kota mana Anda lahir?"
+
+#. question_teacher
+msgctxt "words:question_teacher"
+msgid "What was the name of your favorite teacher?"
+msgstr "Siapa nama guru favorit Anda?"
+
+#. question_street
+msgctxt "words:question_street"
+msgid "What was the name of the street you grew up on?"
+msgstr "Apa nama jalan tempat Anda tumbuh?"
+
+#. question_friend
+msgctxt "words:question_friend"
+msgid "What is the first name of your childhood best friend?"
+msgstr "Siapa nama depan sahabat masa kecil Anda?"
+
+#. question_food
+msgctxt "words:question_food"
+msgid "What was your favorite food as a child?"
+msgstr "Apa makanan favorit Anda semasa kecil?"
+
+#. question_car
+msgctxt "words:question_car"
+msgid "What was the make of your first car?"
+msgstr "Apa nama merek mobil pertama Anda?"
+
+#. question_school
+msgctxt "words:question_school"
+msgid "What was the name of your first school?"
+msgstr "Apa nama sekolah pertama Anda?"
+
+#. setupName
+msgctxt "words:setupName"
+msgid "Raye Setup"
+msgstr "Raye Setup"
+
+#. quit
+msgctxt "words:quit"
+msgid "Close Setup"
+msgstr "Tutup Setup"
+
+#. back
+msgctxt "words:back"
+msgid "Back"
+msgstr "Kembali"
+
+#. next
+msgctxt "words:next"
+msgid "Next"
+msgstr "Selanjutnya"
+
+#. accept
+msgctxt "words:accept"
+msgid "Accept"
+msgstr "Terima"
+
+#. install
+msgctxt "words:install"
+msgid "Install"
+msgstr "Instal"
+
+#. restartNow
+msgctxt "words:restartNow"
+msgid "Restart now"
+msgstr "Mulai ulang sekarang"
+
+#. skip
+msgctxt "words:skip"
+msgid "Skip for now"
+msgstr "Lewati untuk sekarang"
+
+#. change
+msgctxt "words:change"
+msgid "Change"
+msgstr "Ganti"
+
+#. done
+msgctxt "words:done"
+msgid "Done"
+msgstr "Selesai"
+
+#. search
+msgctxt "words:search"
+msgid "Search"
+msgstr "Pencarian"
+
+#. stageRegion
+msgctxt "words:stageRegion"
+msgid "Region"
+msgstr "Wilayah"
+
+#. stageNetwork
+msgctxt "words:stageNetwork"
+msgid "Network"
+msgstr "Jaringan"
+
+#. stageDisk
+msgctxt "words:stageDisk"
+msgid "Disk"
+msgstr "Disk"
+
+#. stageAccount
+msgctxt "words:stageAccount"
+msgid "Account"
+msgstr "Akun"
+
+#. stagePrivacy
+msgctxt "words:stagePrivacy"
+msgid "Privacy"
+msgstr "Privasi"
+
+#. stageDesktop
+msgctxt "words:stageDesktop"
+msgid "Desktop"
+msgstr "Desktop"
+
+#. stageInstall
+msgctxt "words:stageInstall"
+msgid "Install"
+msgstr "Instal"
+
+#. stageOf
+msgctxt "words:stageOf"
+msgid "Step %1 of %2: %3"
+msgstr "Langah %1 dari %2 : %3"
+
+#. quitTitle
+msgctxt "words:quitTitle"
+msgid "Quit Setup?"
+msgstr "Keluar Setup?"
+
+#. quitText
+msgctxt "words:quitText"
+msgid "Raye isn't installed yet. Your PC will restart, and nothing on it has been changed."
+msgstr "Raye masih belum terinstal. Komputer Anda akan memulai ulang, dan tidak ada yang akan berubah."
+
+#. quitRestart
+msgctxt "words:quitRestart"
+msgid "Restart"
+msgstr "Mulai ulang"
+
+#. quitShutDown
+msgctxt "words:quitShutDown"
+msgid "Shut down"
+msgstr "Matikan"
+
+#. quitTextDesktop
+msgctxt "words:quitTextDesktop"
+msgid "Raye isn't installed yet, and nothing on your PC has been changed. You'll go back to the desktop."
+msgstr "Raye masih belum terinstal, dan tidak ada yang berubah pada komputer Anda. Anda akan kembali ke desktop."
+
+#. quitClose
+msgctxt "words:quitClose"
+msgid "Quit Setup"
+msgstr "Keluar Setup"
+
+#. accessibility
+msgctxt "words:accessibility"
+msgid "Accessibility"
+msgstr "Aksesibilitas"
+
+#. onScreenKeyboard
+msgctxt "words:onScreenKeyboard"
+msgid "On-screen keyboard"
+msgstr "Keyboard layar"
+
+#. screenReader
+msgctxt "words:screenReader"
+msgid "Screen reader"
+msgstr "Pembaca layar"
+
+#. screenReaderHint
+msgctxt "words:screenReaderHint"
+msgid "Windows key + Alt + S"
+msgstr "Tombol Windows + Alt + S"
+
+#. languageTitle
+msgctxt "words:languageTitle"
+msgid "Choose your language"
+msgstr "Pilih bahasa Anda"
+
+#. languageText
+msgctxt "words:languageText"
+msgid "You can add more languages later in Settings."
+msgstr "Anda bisa menambahkan lebih banyak bahasa nanti di Pengaturan."
+
+#. languageSearch
+msgctxt "words:languageSearch"
+msgid "Search for a language"
+msgstr "Cari bahasa"
+
+#. checkingPc
+msgctxt "words:checkingPc"
+msgid "Checking your PC…"
+msgstr "Memeriksa komputer Anda…"
+
+#. notReadyTitle
+msgctxt "words:notReadyTitle"
+msgid "This PC can't run Raye"
+msgstr "Komputer ini tidak bisa menjalankan Raye"
+
+#. lowMemory
+msgctxt "words:lowMemory"
+msgid "This PC has less than 2 GB of memory. Raye installs and runs in light mode, but apps open slowly. 2 GB or more is better."
+msgstr "Komputer ini memiliki memori kurang dari 2 GB. Raye memasang dan berjalan di mode ringan, tapi aplikasi akan terbuka lambat. 2 GB atau lebih memori lebih baik."
+
+#. notReadyLine
+msgctxt "words:notReadyLine"
+msgid "Fix this, then start Setup again:"
+msgstr "Perbaiki ini, lalu jalankan Setup kembali:"
+
+#. cpuOldTitle
+msgctxt "words:cpuOldTitle"
+msgid "This PC's processor is on the older side"
+msgstr "Prosesor komputer ini sudah tua"
+
+#. cpuOldText
+msgctxt "words:cpuOldText"
+msgid "Raye Linux runs on it, but some apps and games need a newer processor and won't open."
+msgstr "Raye Linux bisa berjalan padanya, tapi beberapa aplikasi dan game yang memerlukan prosesor lebih modern tidak akan terbuka."
+
+#. cpuTooOldTitle
+msgctxt "words:cpuTooOldTitle"
+msgid "This PC's processor is too old for Raye Linux"
+msgstr "Prosesor komputer ini terlalu tua untuk menjalankan Raye Linux"
+
+#. cpuTooOldText
+msgctxt "words:cpuTooOldText"
+msgid "Raye needs a 64-bit processor with SSE2. It won't start on this one."
+msgstr "Raye memerlukan prosesor 64-bit dengan SSE2. Raye tidak akan berjalan pada yang ini."
+
+#. beforeTitle
+msgctxt "words:beforeTitle"
+msgid "Before you install next to Windows"
+msgstr "Sebelum Anda memasang bersebelahan dengan Windows"
+
+#. beforeTitleDisk
+msgctxt "words:beforeTitleDisk"
+msgid "Before you install"
+msgstr "Sebelum Anda instal"
+
+#. bitlockerTitle
+msgctxt "words:bitlockerTitle"
+msgid "Windows is encrypted (BitLocker)"
+msgstr "Windows terenkripsi (BitLocker)"
+
+#. bitlocker
+msgctxt "words:bitlocker"
+msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again. Already turned it off? Windows may still be decrypting. Wait until it says it has finished."
+msgstr "Windows terenkripsi (BitLocker), jadi Raye tidak bisa membuat ruang di sebelahnya. Di Windows, cari BitLocker di menu Start, matikan itu dan tunggu hingga selesai. Lalu tekan Shift ketika Anda memilih Matikan (Shut down), dan mulai dari flashdisk lagi. Sudah dimatikan? Windows mungkin masih mendekripsi. Tunggu hingga selesai."
+
+#. hibernated
+msgctxt "words:hibernated"
+msgid "Windows isn't fully shut down, so Raye can't make room next to it. Start Windows, then hold Shift while you select Shut down in Start, and start from the USB stick again."
+msgstr "Windows belum dimatikan sepenuhnya, jadi Raye tidak bisa membuat ruang di sampingnya. Mulai Windows, lalu tekan Shift ketika Anda memilih Matikan (Shut down) di menu start dan mulai dari flashdisk lagi."
+
+#. ntfsDirty
+msgctxt "words:ntfsDirty"
+msgid "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back."
+msgstr "Windows tidak dimatikan sepenuhnya, jadi Raye tidak bisa membuat ruang di sampingnya. Mulai Windows, lalu Matikan (Shut down) dari menu Start -- bukan mode Tidur, bukan Mulai ulang -- dan kembali lagi."
+
+#. ntfsCheck
+msgctxt "words:ntfsCheck"
+msgid "Windows wants to check this disk first. Start Windows and let it finish. If no check starts, right-click the disk in File Explorer, open Properties, then Tools, and select Check. Then hold Shift while you select Shut down, and start from the USB stick again."
+msgstr "Windows ingin memeriksa disk ini terlebih dahulu. Mulai Windows dan biarkan selesai terlebih dahulu. Jika tidak ada pemeriksaan yang dimulai, klik-kanan disk tersebut di File Explorer, buka Properti, lalu tab Alat, dan pilih Periksa. Kemudian tekan Shift selama memilih Matikan (Shut down), dan mulai dari flashdisk lagi."
+
+#. ntfsBusy
+msgctxt "words:ntfsBusy"
+msgid "Something else is holding this Windows volume -- another system that is still running, or a RAID set the firmware set up. Raye can't make room next to it."
+msgstr "Sesuatu masih menahan volume Windows ini -- sistem lain yang masih berjalan, atau perangkat RAID yang disiapkan firmware. Raye tidak bisa membuat ruang di sebelahnya ."
+
+#. ntfsUnknown
+msgctxt "words:ntfsUnknown"
+msgid "Raye couldn't make sense of the Windows volume on this disk, so it won't try to resize it. Erase the disk or pick another one."
+msgstr "Raye tidak bisa mendeteksi volume Windows pada disk ini, jadi Raye tidak akan mencoba mengubah ukurannya. Hapus disk tersebut atau pilih yang lain."
+
+#. sharedEfi
+msgctxt "words:sharedEfi"
+msgid "Another Linux system starts from this disk. Raye gets a boot partition of its own next to it, so that system keeps starting the way it does now."
+msgstr "Sistem Linux lain mulai dari disk ini. Raye mendapat partisi boot miliknya sendiri disebelahnya, jadi sistem itu akan tetap mulai dengan caranya sekarang."
+
+#. linuxHibernated
+msgctxt "words:linuxHibernated"
+msgid "A Linux system on this disk is hibernated. Start it, shut it down normally, then come back."
+msgstr "Sebuah sistem Linux pada disk ini sedang dalam mode hibernasi. Mulai dan Matikan itu secara normal, lalu kembali lagi."
+
+#. linuxCheck
+msgctxt "words:linuxCheck"
+msgid "%1 wasn't shut down properly, so Raye won't resize it. Start it, shut it down normally, then come back."
+msgstr "%1 belum dimatikan sepenuhnya, jadi Raye tidak akan mengubah ukurannya. Mulai dan Matikan itu secara normal, lalu kembali lagi."
+
+#. linuxUnknown
+msgctxt "words:linuxUnknown"
+msgid "Raye couldn't read %1 well enough to resize it safely."
+msgstr "Raye tidak bisa membaca isi %1 dengan baik untuk mengubah ukurannya secara aman."
+
+#. btrfsMulti
+msgctxt "words:btrfsMulti"
+msgid "%1 spans more than one disk, so Raye can't make it smaller."
+msgstr "%1 mencakup lebih dari satu disk, jadi Raye tidak bisa mengecilkannya."
+
+#. xfs
+msgctxt "words:xfs"
+msgid "%1 uses XFS, which can't be made smaller. You can still replace it or use free space."
+msgstr "%1 menggunakan format XFS, yang mana tidak bisa dikecilkan. Anda tetap bisa menggantinya atau menggunakan ruang bebas."
+
+#. encrypted
+msgctxt "words:encrypted"
+msgid "%1 is encrypted, so Raye can't make it smaller. You can still replace it or use free space."
+msgstr "%1 terenkripsi, jadi Raye tidak bisa mengecilkannya. Anda tetap bisa menggantinya atau menggunakan ruang bebas."
+
+#. lvm
+msgctxt "words:lvm"
+msgid "%1 uses LVM, so Raye can't make it smaller. You can still replace it or use free space."
+msgstr "%1 menggunakan LVM, jadi Raye tidak bisa mengecilkannya. Anda tetap bisa menggantinya atau menggunakan ruang bebas."
+
+#. fullTable
+msgctxt "words:fullTable"
+msgid "This disk's older layout already holds as many partitions as it can, so Raye can only be installed on it by erasing it."
+msgstr "Tata letak disk ini tua dan sudah menampung partisi sebanyak kemampuannya, jadi Raye hanya bisa diinstal dengan menghapusnya."
+
+#. eraseStillFine
+msgctxt "words:eraseStillFine"
+msgid "You can still go on if you mean to erase the disk."
+msgstr "Anda masih bisa melanjutkan jika Anda bermaksud menghapus disk tersebut."
+
+#. regionTitle
+msgctxt "words:regionTitle"
+msgid "Is this the right country or region?"
+msgstr "Apakah ini negara atau wilayah yang sesuai?"
+
+#. regionText
+msgctxt "words:regionText"
+msgid "This sets your time zone and the way dates and numbers look."
+msgstr "Ini mengatur zona waktu dan tampilan dari tanggal dan angka."
+
+#. regionSearch
+msgctxt "words:regionSearch"
+msgid "Search for a country or region"
+msgstr "Cari negara atau wilayah"
+
+#. timeZone
+msgctxt "words:timeZone"
+msgid "Time zone"
+msgstr "Zona waktu"
+
+#. notListed
+msgctxt "words:notListed"
+msgid "My country isn't listed"
+msgstr "Negara saya tidak ada di daftar"
+
+#. pickZone
+msgctxt "words:pickZone"
+msgid "Pick your time zone"
+msgstr "Pilih zona waktu Anda"
+
+#. zoneArea
+msgctxt "words:zoneArea"
+msgid "Area"
+msgstr "Area"
+
+#. zoneCity
+msgctxt "words:zoneCity"
+msgid "City"
+msgstr "Kota"
+
+#. backToList
+msgctxt "words:backToList"
+msgid "Back to the list"
+msgstr "Kembali ke daftar"
+
+#. keyboardTitle
+msgctxt "words:keyboardTitle"
+msgid "Is this the right keyboard layout?"
+msgstr "Apakah ini tata letak keyboard yang sesuai?"
+
+#. keyboardText
+msgctxt "words:keyboardText"
+msgid "If you also use another layout, you can add it below."
+msgstr "Jika Anda memakai tata letak lain, Anda bisa menambahkannya di bawah."
+
+#. keyboardSearch
+msgctxt "words:keyboardSearch"
+msgid "Search for a layout"
+msgstr "Cari tata letak"
+
+#. variant
+msgctxt "words:variant"
+msgid "Type"
+msgstr "Jenis"
+
+#. variantDefault
+msgctxt "words:variantDefault"
+msgid "Default"
+msgstr "Bawaan"
+
+#. addSecond
+msgctxt "words:addSecond"
+msgid "Add a second layout"
+msgstr "Tambahkan tata letak kedua"
+
+#. secondLayout
+msgctxt "words:secondLayout"
+msgid "Second layout"
+msgstr "Tata letak kedua"
+
+#. remove
+msgctxt "words:remove"
+msgid "Remove"
+msgstr "Hapus"
+
+#. switchHint
+msgctxt "words:switchHint"
+msgid "Switch layouts with Windows key + Space."
+msgstr "Ganti tata letak dengan tombol Windows + Spasi."
+
+#. tryKeyboard
+msgctxt "words:tryKeyboard"
+msgid "Type here to try your keyboard"
+msgstr "Ketik di sini untuk mencoba keyboard"
+
+#. chooseSecond
+msgctxt "words:chooseSecond"
+msgid "Choose the second layout"
+msgstr "Pilih tata letak kedua"
+
+#. networkTitle
+msgctxt "words:networkTitle"
+msgid "Let's connect you to a network"
+msgstr "Mari hubungkan Anda ke jaringan"
+
+#. networkText
+msgctxt "words:networkText"
+msgid "Raye uses the internet to set the clock and get the latest fixes after setup."
+msgstr "Raye menggunakan internet untuk mengatur jam dan mendapat pembaruan terbaru setelah setup."
+
+#. connectedTo
+msgctxt "words:connectedTo"
+msgid "Connected to %1"
+msgstr "Terhubung ke %1"
+
+#. wiredConnected
+msgctxt "words:wiredConnected"
+msgid "Connected with a cable"
+msgstr "Terhubung melalui kabel"
+
+#. online
+msgctxt "words:online"
+msgid "You're online."
+msgstr "Anda online."
+
+#. wifiPassword
+msgctxt "words:wifiPassword"
+msgid "Network security key"
+msgstr "Kunci keamanan jaringan"
+
+#. connect
+msgctxt "words:connect"
+msgid "Connect"
+msgstr "Hubungkan"
+
+#. connecting
+msgctxt "words:connecting"
+msgid "Connecting…"
+msgstr "Menghubungkan…"
+
+#. connected
+msgctxt "words:connected"
+msgid "Connected"
+msgstr "Terhubung"
+
+#. secured
+msgctxt "words:secured"
+msgid "Secured"
+msgstr "Teramankan"
+
+#. open
+msgctxt "words:open"
+msgid "Open"
+msgstr "Buka"
+
+#. couldNotConnect
+msgctxt "words:couldNotConnect"
+msgid "Couldn't connect to %1. Check the key and try again."
+msgstr "Tidak bisa terhubung ke %1. Periksa kembali kata kunci dan coba lagi."
+
+#. noInternet
+msgctxt "words:noInternet"
+msgid "I don't have internet"
+msgstr "Saya tidak punya internet"
+
+#. signInPage
+msgctxt "words:signInPage"
+msgid "This network wants you to sign in on a web page. Use another network, or continue without the internet."
+msgstr "Jaringan ini ingin Anda masuk melalui halaman web. Gunakan jaringan lain atau lanjutkan tanpa internet."
+
+#. limited
+msgctxt "words:limited"
+msgid "Connected to the network, but the internet can't be reached."
+msgstr "Terhubung ke jaringan, tapi tidak terhubung ke internet."
+
+#. noCard
+msgctxt "words:noCard"
+msgid "No network card was found on this PC. You can continue without the internet."
+msgstr "Kartu jaringan tidak ditemukan pada komputer ini. Anda tetap bisa melanjutkan tanpa internet."
+
+#. noWifi
+msgctxt "words:noWifi"
+msgid "No Wi-Fi card was found. Plug in a network cable, or continue without the internet."
+msgstr "Kartu Wi-Fi tidak ditemukan pada komputer ini. Hubungkan kabel jaringan, atau lanjutkan tanpa internet."
+
+#. scanning
+msgctxt "words:scanning"
+msgid "Looking for networks…"
+msgstr "Mencari jaringan…"
+
+#. diskTitle
+msgctxt "words:diskTitle"
+msgid "Where do you want to install Raye?"
+msgstr "Di mana Anda ingin memasang Raye?"
+
+#. diskText
+msgctxt "words:diskText"
+msgid "Choose how Raye uses this disk."
+msgstr "Pilih bagaimana Raye menggunakan disk ini."
+
+#. diskPickTitle
+msgctxt "words:diskPickTitle"
+msgid "Choose a disk"
+msgstr "Pilih sebuah disk"
+
+#. diskWhereInside
+msgctxt "words:diskWhereInside"
+msgid "Disk inside this PC"
+msgstr "Disk dalam komputer ini"
+
+#. diskWhereStick
+msgctxt "words:diskWhereStick"
+msgid "USB stick"
+msgstr "Flashdisk"
+
+#. diskWhereExternal
+msgctxt "words:diskWhereExternal"
+msgid "External USB disk"
+msgstr "Flashdisk eksternal"
+
+#. diskWhereCard
+msgctxt "words:diskWhereCard"
+msgid "Memory card"
+msgstr "Kartu memori"
+
+#. diskWhereUnknown
+msgctxt "words:diskWhereUnknown"
+msgid "Another disk"
+msgstr "Disk lain"
+
+#. diskUnknownLine
+msgctxt "words:diskUnknownLine"
+msgid "Raye can't tell whether this is inside the PC."
+msgstr "Raye tidak bisa menentukan disk ini berada dalam komputer atau bukan."
+
+#. diskUsbTitle
+msgctxt "words:diskUsbTitle"
+msgid "Plugged into this PC"
+msgstr "Terhubung ke komputer ini"
+
+#. diskUsbLine
+msgctxt "words:diskUsbLine"
+msgid "If you install Raye on one of these, it only starts while it is plugged in."
+msgstr "Jika Anda memasang Raye pada salah satunya, maka Raye hanya akan mulai ketika disk terhubung."
+
+#. diskStartStick
+msgctxt "words:diskStartStick"
+msgid "The USB stick you started from. You can't choose it."
+msgstr "Flashdisk yang Anda mulai. Anda tidak bisa memilihnya."
+
+#. diskStartDisk
+msgctxt "words:diskStartDisk"
+msgid "The disk Raye started from. You can't choose it."
+msgstr "Disk di mana Raye mulai, Anda tidak bisa memilihnya."
+
+#. diskOnEmpty
+msgctxt "words:diskOnEmpty"
+msgid "empty"
+msgstr "kosong"
+
+#. diskOnUsed
+msgctxt "words:diskOnUsed"
+msgid "%1 used"
+msgstr "%1 terpakai"
+
+#. diskOnFiles
+msgctxt "words:diskOnFiles"
+msgid "your files: %1 used"
+msgstr "file Anda: %1 terpakai"
+
+#. diskOnSomething
+msgctxt "words:diskOnSomething"
+msgid "not empty"
+msgstr "tidak kosong"
+
+#. diskSerialEnds
+msgctxt "words:diskSerialEnds"
+msgid "serial number ends in %1"
+msgstr "nomor seri berakhiran %1"
+
+#. diskInInside
+msgctxt "words:diskInInside"
+msgid "inside this PC"
+msgstr "di dalam komputer ini"
+
+#. diskInStick
+msgctxt "words:diskInStick"
+msgid "USB stick"
+msgstr "Flashdisk"
+
+#. diskInExternal
+msgctxt "words:diskInExternal"
+msgid "external USB disk"
+msgstr "flashdisk eksternal"
+
+#. diskInCard
+msgctxt "words:diskInCard"
+msgid "memory card"
+msgstr "kartu memori"
+
+#. diskInUnknown
+msgctxt "words:diskInUnknown"
+msgid "may not be inside this PC"
+msgstr "mungkin tidak berada di dalam komputer ini"
+
+#. readyLose
+msgctxt "words:readyLose"
+msgid "Everything on %1 will be deleted."
+msgstr "Semua dalam %1 akan dihapus."
+
+#. readyLosePart
+msgctxt "words:readyLosePart"
+msgid "%1 on %2 will be deleted."
+msgstr "%1 pada %2 akan dihapus."
+
+#. readyUsbTick
+msgctxt "words:readyUsbTick"
+msgid "I understand that Raye only starts while %1 is plugged in."
+msgstr "Saya mengerti kalau Raye hanya akan mulai jika %1 terhubung."
+
+#. diskScanning
+msgctxt "words:diskScanning"
+msgid "Checking your disks…"
+msgstr "Memeriksa disk Anda…"
+
+#. diskNone
+msgctxt "words:diskNone"
+msgid "Raye can't find a disk to install on. Plug one in, then select Refresh."
+msgstr "Raye tidak menemukan disk untuk diinstal. Hubungkan, lalu pilih Segarkan."
+
+#. diskBlockedLive
+msgctxt "words:diskBlockedLive"
+msgid "this is the USB stick Raye started from."
+msgstr "ini adalah flashdisk tempat Raye dimulai."
+
+#. diskBlockedSmall
+msgctxt "words:diskBlockedSmall"
+msgid "too small. Raye needs at least 20 GB (40 GB recommended)."
+msgstr "terlalu kecil. Raye butuh minimal 20 GB (40 GB direkomendasikan)."
+
+#. diskBlockedInUse
+msgctxt "words:diskBlockedInUse"
+msgid "something on it is in use, so Raye won't touch it."
+msgstr "sesuatu pada disk tersebut sedang digunakan, jadi Raye tidak akan menyentuhnya."
+
+#. diskBlockedUnreadable
+msgctxt "words:diskBlockedUnreadable"
+msgid "Raye couldn't read it, so it won't touch it. Check the cable, or restart the PC and try again."
+msgstr "Raye tidak bisa membacanya, jadi Raye tidak akan menyentuhnya. Periksa kabelnya, atau mulai ulang komputer lalu coba lagi."
+
+#. diskBlockedReadOnly
+msgctxt "words:diskBlockedReadOnly"
+msgid "it only allows reading, so Raye can't be installed on it. Some drives lock themselves when they wear out."
+msgstr "disk hanya mengizinkan membaca, jadi Raye tidak bisa diinstal padanya. Beberapa disk mengunci dirinya ketika sudah aus."
+
+#. diskSize
+msgctxt "words:diskSize"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+#. diskShare
+msgctxt "words:diskShare"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#. diskThisPartition
+msgctxt "words:diskThisPartition"
+msgid "this partition"
+msgstr "partisi ini"
+
+#. diskThisVolume
+msgctxt "words:diskThisVolume"
+msgid "this partition"
+msgstr "partisi ini"
+
+#. diskShrinkTitle
+msgctxt "words:diskShrinkTitle"
+msgid "Install next to %1"
+msgstr "Instal di sebelah %1"
+
+#. diskShrinkLine
+msgctxt "words:diskShrinkLine"
+msgid "%1 and your files stay. Raye takes room from its volume."
+msgstr "%1 dan file Anda tetap ada. Raye hanya mengambil ruang dari volumenya."
+
+#. diskShrinkNote
+msgctxt "words:diskShrinkNote"
+msgid "Windows may check its disk the first time it starts afterwards. Let it finish."
+msgstr "Windows mungkin memeriksa disk-nya untuk pertama kali dimulai. Biarkan itu selesai."
+
+#. diskShrinkNoteLinux
+msgctxt "words:diskShrinkNoteLinux"
+msgid "Raye checks the volume first and stops if anything looks wrong. Back up anything you can't lose before you go on."
+msgstr "Raye memeriksa volume terlebih dahulu dan berhenti jika ada yang tidak benar. Cadangkan semua yang tidak boleh hilang sebelum dimulai."
+
+#. diskReplacePartition
+msgctxt "words:diskReplacePartition"
+msgid "partition %1 (%2)"
+msgstr "partisi %1 (%2)"
+
+#. confirmCancel
+msgctxt "words:confirmCancel"
+msgid "Cancel"
+msgstr "Batalkan"
+
+#. confirmEraseTitle
+msgctxt "words:confirmEraseTitle"
+msgid "Erase this disk?"
+msgstr "Hapus disk ini?"
+
+#. confirmEraseText
+msgctxt "words:confirmEraseText"
+msgid "Everything on %1 will be deleted: files, apps, settings and any other system on it. This can't be undone."
+msgstr "Semua pada %1 akan dihapus: file, aplikasi, pengaturan, dan sistem lain di dalamnya. Aksi ini tidak bisa dibatalkan."
+
+#. confirmEraseBitlocker
+msgctxt "words:confirmEraseBitlocker"
+msgid "Files on it are encrypted with BitLocker. Raye can't read or save them, and they can't be recovered after this. Copy what you need in Windows first."
+msgstr "File di dalamnya terenkripsi dengan BitLocker. Raye tidak bisa membaca atau menyimpannya, dan file-file tersebut tidak bisa dipulihkan setelahnya. Salin apa yang Anda butuhkan di Windows terlebih dahulu."
+
+#. confirmErase
+msgctxt "words:confirmErase"
+msgid "Erase"
+msgstr "Hapus"
+
+#. confirmReplaceTitle
+msgctxt "words:confirmReplaceTitle"
+msgid "Delete %1?"
+msgstr "Hapus %1?"
+
+#. confirmReplaceText
+msgctxt "words:confirmReplaceText"
+msgid "Everything on %1 (%2) will be deleted, including the files on it. The rest of the disk stays as it is. This can't be undone."
+msgstr "Semua pada %1 (%2) akan dihapus, termasuk file di dalamnya. Sisa disk lainnya tetap seperti apa adanya. Ini tidak dapat dibatalkan."
+
+#. confirmReplace
+msgctxt "words:confirmReplace"
+msgid "Delete"
+msgstr "Hapus"
+
+#. confirmShrinkTitle
+msgctxt "words:confirmShrinkTitle"
+msgid "Make %1 smaller?"
+msgstr "Buat %1 lebih kecil?"
+
+#. confirmShrinkText
+msgctxt "words:confirmShrinkText"
+msgid "Raye checks %1, then makes it smaller to make room. Its files stay, but a power cut in the middle can damage them, so back up anything important first."
+msgstr "Raye memeriksa %1, lalu mengecilkannya untuk membuat ruang. File di dalamnya tetap ada, tapi mati mendadak di prosesnya dapat merusaknya, jadi cadangkan hal-hal penting terlebih dahulu."
+
+#. confirmShrink
+msgctxt "words:confirmShrink"
+msgid "Continue"
+msgstr "Lanjutkan"
+
+#. diskSlider
+msgctxt "words:diskSlider"
+msgid "How much room each system gets"
+msgstr "Berapa banyak ruang yang didapatkan setiap sistem"
+
+#. diskFreeTitle
+msgctxt "words:diskFreeTitle"
+msgid "Use the free space"
+msgstr "Gunakan ruang bebas"
+
+#. diskFreeLine
+msgctxt "words:diskFreeLine"
+msgid "%1 not used by anything. Nothing else on the disk changes."
+msgstr "%1 tidak digunakan untuk apapun. Tidak ada lagi yang berubah pada disk ini."
+
+#. diskReplaceTitle
+msgctxt "words:diskReplaceTitle"
+msgid "Replace %1"
+msgstr "Ganti %1"
+
+#. diskReplaceLine
+msgctxt "words:diskReplaceLine"
+msgid "Everything on %1 (%2) will be deleted."
+msgstr "Semua yang ada di dalam %1 (%2) akan dihapus."
+
+#. diskEraseTitle
+msgctxt "words:diskEraseTitle"
+msgid "Erase this disk"
+msgstr "Hapus disk ini"
+
+#. diskEraseLine
+msgctxt "words:diskEraseLine"
+msgid "Everything on this disk will be deleted."
+msgstr "Semua yang ada di disk ini akan dihapus."
+
+#. diskEmptyTitle
+msgctxt "words:diskEmptyTitle"
+msgid "Use this disk"
+msgstr "Gunakan disk ini"
+
+#. diskEmptyLine
+msgctxt "words:diskEmptyLine"
+msgid "This disk is empty. Raye will use all of it."
+msgstr "Disk ini kosong. Raye akan memakai keseluruhannya."
+
+#. diskOldTable
+msgctxt "words:diskOldTable"
+msgid "This disk uses an older layout, so Raye can only be installed on it by erasing it."
+msgstr "Disk ini menggunakan tata letak lama, jadi Raye hanya bisa diinstal dengan menghapusnya."
+
+#. diskNow
+msgctxt "words:diskNow"
+msgid "Now"
+msgstr "Sekarang"
+
+#. diskAfter
+msgctxt "words:diskAfter"
+msgid "After the install"
+msgstr "Setelah instalasi"
+
+#. diskFreeWord
+msgctxt "words:diskFreeWord"
+msgid "Free space"
+msgstr "Ruang kosong"
+
+#. diskWindowsFiles
+msgctxt "words:diskWindowsFiles"
+msgid "Bring my files from Windows after setup"
+msgstr "Bawa file-file saya dari Windows setelah setup"
+
+#. diskWindowsFilesLine
+msgctxt "words:diskWindowsFilesLine"
+msgid "Windows stays as it is. You'll pick the folders to copy after you first sign in."
+msgstr "Windows tetap seperti semula. Anda pilih folder untuk disalin setelah masuk pertama kali."
+
+#. diskEncrypt
+msgctxt "words:diskEncrypt"
+msgid "Encrypt Raye with a password"
+msgstr "Enkripsi Raye dengan sebuah kata sandi"
+
+#. diskEncryptLine
+msgctxt "words:diskEncryptLine"
+msgid "If this PC is lost or stolen, nobody can read your files without this password."
+msgstr "Jika komputer ini hilang atau dicuri, tidak ada yang bisa membaca file Anda tanpa kata sandi ini."
+
+#. diskKeyboardLine
+msgctxt "words:diskKeyboardLine"
+msgid "You need a keyboard plugged in to type this password at every start."
+msgstr "Anda memerlukan keyboard yang terhubung untuk mengetik kata sandi ini setiap memulai."
+
+#. rowChosen
+msgctxt "words:rowChosen"
+msgid "%1, selected"
+msgstr "%1, terpilih"
+
+#. diskPassLabel
+msgctxt "words:diskPassLabel"
+msgid "Disk password"
+msgstr "Kata sandi untuk disk"
+
+#. diskPassAgainLabel
+msgctxt "words:diskPassAgainLabel"
+msgid "Confirm disk password"
+msgstr "Konfimasi kata sandi untuk disk"
+
+#. diskPassShort
+msgctxt "words:diskPassShort"
+msgid "Use at least %1 characters."
+msgstr "Utilisez au moins %1 caractères."
+
+#. diskPassMismatch
+msgctxt "words:diskPassMismatch"
+msgid "The passwords don't match."
+msgstr "Les mots de passe ne correspondent pas."
+
+#. diskLookAgain
+msgctxt "words:diskLookAgain"
+msgid "Refresh"
+msgstr "Actualiser"
+
+#. diskDetailErase
+msgctxt "words:diskDetailErase"
+msgid "Everything on %1 is deleted."
+msgstr "Tout ce qui se trouve sur %1 est supprimé."
+
+#. diskDetailShrink
+msgctxt "words:diskDetailShrink"
+msgid "%1 keeps %2."
+msgstr "%1 garde %2."
+
+#. diskDetailRaye
+msgctxt "words:diskDetailRaye"
+msgid "Raye gets %1."
+msgstr "Raye obtient %1."
+
+#. diskDetailReplace
+msgctxt "words:diskDetailReplace"
+msgid "%1 (%2) is deleted. Everything else stays."
+msgstr "%1 (%2) est supprimé. Tout le reste ne change pas."
+
+#. diskDetailEncrypted
+msgctxt "words:diskDetailEncrypted"
+msgid "Raye is encrypted."
+msgstr "Raye est chiffré."
+
+#. folderDesktop
+msgctxt "words:folderDesktop"
+msgid "Desktop"
+msgstr "Bureau"
+
+# Machine translation (2026-12), please review.
+#. folderDocuments
+msgctxt "words:folderDocuments"
+msgid "Documents"
+msgstr "Documents"
+
+#. folderDownloads
+msgctxt "words:folderDownloads"
+msgid "Downloads"
+msgstr "Téléchargements"
+
+#. folderMusic
+msgctxt "words:folderMusic"
+msgid "Music"
+msgstr "Musique"
+
+#. folderPictures
+msgctxt "words:folderPictures"
+msgid "Pictures"
+msgstr "Images"
+
+#. folderVideos
+msgctxt "words:folderVideos"
+msgid "Videos"
+msgstr "Vidéos"
+
+#. folderFirefox
+msgctxt "words:folderFirefox"
+msgid "Firefox profile"
+msgstr "Profil Firefox"
+
+#. folderChrome
+msgctxt "words:folderChrome"
+msgid "Chrome profile"
+msgstr "Profil Chrome"
+
+#. folderChromium
+msgctxt "words:folderChromium"
+msgid "Chromium profile"
+msgstr "Profil Chromium"
+
+#. keptWallpaper
+msgctxt "words:keptWallpaper"
+msgid "Your wallpaper"
+msgstr "Votre fond d'écran"
+
+#. keptWifi
+msgctxt "words:keptWifi"
+msgid "Saved Wi-Fi networks"
+msgstr "Réseaux Wi-Fi enregistrés"
+
+#. keptWifiCount
+msgctxt "words:keptWifiCount"
+msgid "%1 networks"
+msgstr "%1 réseaux"
+
+#. keptApps
+msgctxt "words:keptApps"
+msgid "Your apps, reinstalled from the Store"
+msgstr "Vos applis, réinstallées depuis le Store"
+
+#. keptAppsCount
+msgctxt "words:keptAppsCount"
+msgid "%1 apps"
+msgstr "%1 applis"
+
+#. diskKeepTitle
+msgctxt "words:diskKeepTitle"
+msgid "Replace %1 and keep my files"
+msgstr "Remplacer %1 et garder mes fichiers"
+
+#. diskKeepLine
+msgctxt "words:diskKeepLine"
+msgid "Your Desktop, Documents, Downloads, Music, Pictures and Videos come with you (%2). Everything else on %1 is deleted."
+msgstr "Votre Bureau, vos Documents, Téléchargements, Musique, Images et Vidéos vous suivent (%2). Tout le reste de %1 est supprimé."
+
+#. diskKeepRoom
+msgctxt "words:diskKeepRoom"
+msgid "Raye can't keep your files from %1 here: copying them safely takes %2 on this disk, and there's %3. Copy them to a USB drive first, or free up some space in it."
+msgstr "Raye ne peut pas garder vos fichiers de %1 ici : les copier sans risque demande %2 sur ce disque, et il y a %3. Copiez-les d'abord sur une clé USB, ou libérez-y de la place."
+
+#. diskKeepUnreadable
+msgctxt "words:diskKeepUnreadable"
+msgid "Some of your files on %1 can't be read, so Raye can't promise to keep them. Copy them to a USB drive first."
+msgstr "Certains de vos fichiers de %1 ne peuvent pas être lus : Raye ne peut pas promettre de les garder. Copiez-les d'abord sur une clé USB."
+
+#. confirmKeepTitle
+msgctxt "words:confirmKeepTitle"
+msgid "Replace %1 and keep your files?"
+msgstr "Remplacer %1 et garder vos fichiers ?"
+
+#. confirmKeepStage
+msgctxt "words:confirmKeepStage"
+msgid "Raye copies these folders into your new account and checks every file. Then %1 is deleted, with its apps, settings and every other file."
+msgstr "Raye copie ces dossiers dans votre nouveau compte et vérifie chaque fichier. Ensuite %1 est supprimé, avec ses applis, ses paramètres et tous ses autres fichiers."
+
+#. confirmKeepHome
+msgctxt "words:confirmKeepHome"
+msgid "These folders move into your new account. The partition they're on stays as it is. %1 is deleted, with its apps and settings."
+msgstr "Ces dossiers vont dans votre nouveau compte. La partition où ils se trouvent ne change pas. %1 est supprimé, avec ses applis et ses paramètres."
+
+#. confirmKeepSafe
+msgctxt "words:confirmKeepSafe"
+msgid "If a single file can't be copied, %1 isn't deleted."
+msgstr "Si un seul fichier ne peut pas être copié, %1 n'est pas supprimé."
+
+# Machine translation (2026-12), please review.
+#. confirmKeepFolder
+msgctxt "words:confirmKeepFolder"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#. confirmKeepFiles
+msgctxt "words:confirmKeepFiles"
+msgid "%1 · %2 files"
+msgstr "%1 · %2 fichiers"
+
+#. confirmKeep
+msgctxt "words:confirmKeep"
+msgid "Replace and keep"
+msgstr "Remplacer et garder"
+
+#. diskDetailKeep
+msgctxt "words:diskDetailKeep"
+msgid "%1 is replaced by Raye. Your folders (%2) come to your new account first."
+msgstr "%1 est remplacé par Raye. Vos dossiers (%2) vont d'abord dans votre nouveau compte."
+
+#. keepDone
+msgctxt "words:keepDone"
+msgid "Your files from %1 are in your folders."
+msgstr "Vos fichiers de %1 sont dans vos dossiers."
+
+#. keepLeft
+msgctxt "words:keepLeft"
+msgid "Some of your files couldn't be copied. Nothing was lost: all of them are still on this PC, in the partition named raye_files."
+msgstr "Certains de vos fichiers n'ont pas pu être copiés. Rien n'est perdu : ils sont tous encore sur ce PC, dans la partition nommée raye_files."
+
+#. keepNotMoved
+msgctxt "words:keepNotMoved"
+msgid "Some of your folders couldn't be moved. Nothing was deleted: they're still in your Home folder."
+msgstr "Certains de vos dossiers n'ont pas pu être déplacés. Rien n'a été supprimé : ils sont toujours dans votre dossier personnel."
+
+#. doneDesktopFallback
+msgctxt "words:doneDesktopFallback"
+msgid "Hyprland couldn't be installed, so Raye starts with KDE Plasma."
+msgstr "Hyprland n'a pas pu être installé, Raye démarrera donc avec KDE Plasma."
+
+#. deviceTitle
+msgctxt "words:deviceTitle"
+msgid "Let's name your device"
+msgstr "Donnons un nom à votre appareil"
+
+#. deviceText
+msgctxt "words:deviceText"
+msgid "A name makes it easier to recognize this PC on your network and when you share files."
+msgstr "Un nom permet de reconnaître plus facilement ce PC sur votre réseau et quand vous partagez des fichiers."
+
+#. deviceName
+msgctxt "words:deviceName"
+msgid "Device name"
+msgstr "Nom de l'appareil"
+
+#. deviceRules
+msgctxt "words:deviceRules"
+msgid "Letters, numbers and hyphens, up to 63 characters. No spaces."
+msgstr "Lettres, chiffres et traits d'union, 63 caractères au plus. Pas d'espace."
+
+#. deviceSkip
+msgctxt "words:deviceSkip"
+msgid "Leave it empty and Raye picks one from your name."
+msgstr "Laissez vide et Raye en choisira un d'après votre nom."
+
+#. accountTitle
+msgctxt "words:accountTitle"
+msgid "Sign in with your Raye account"
+msgstr "Connectez-vous avec votre compte Raye"
+
+#. accountText
+msgctxt "words:accountText"
+msgid "Bring your settings, wallpaper, Store apps and security questions with you. You sign in on the account website, in your browser."
+msgstr "Bawa pengaturan, wallpaper, aplikasi dari Store dan pertanyaan keamanan dengan Anda. Anda bisa masuk dengan akun website, di dalam browser."
+
+#. accountSignIn
+msgctxt "words:accountSignIn"
+msgid "Sign in with my Raye account"
+msgstr "Masuk dengan akun Raye"
+
+#. accountLocal
+msgctxt "words:accountLocal"
+msgid "Use a local account instead"
+msgstr "Gunakan akun lokal"
+
+#. accountLater
+msgctxt "words:accountLater"
+msgid "Sign in later"
+msgstr "Masuk nanti"
+
+#. accountChosen
+msgctxt "words:accountChosen"
+msgid "After setup, Raye opens the account website so you can sign in."
+msgstr "Setelah setup, Raye membuka akun website jadi Anda bisa masuk ."
+
+#. userTitle
+msgctxt "words:userTitle"
+msgid "Who's going to use this PC?"
+msgstr "Siapa yang akan menggunakan komputer ini?"
+
+#. userText
+msgctxt "words:userText"
+msgid "You'll use this name and password to sign in to this PC."
+msgstr "Anda akan menggunakan nama dan kata sandi ini untuk masuk ke komputer ini."
+
+#. fullName
+msgctxt "words:fullName"
+msgid "Name"
+msgstr "Nama"
+
+#. userName
+msgctxt "words:userName"
+msgid "Account name"
+msgstr "Nama akun"
+
+#. userNameLine
+msgctxt "words:userNameLine"
+msgid "Account name: %1"
+msgstr "Nama akun: %1"
+
+#. password
+msgctxt "words:password"
+msgid "Password"
+msgstr "Kata sandi"
+
+#. confirmPassword
+msgctxt "words:confirmPassword"
+msgid "Confirm password"
+msgstr "Konfirmasi kata sandi"
+
+#. passwordsDiffer
+msgctxt "words:passwordsDiffer"
+msgid "The passwords don't match."
+msgstr "Kata sandi tidak cocok."
+
+#. hint
+msgctxt "words:hint"
+msgid "Password hint (optional)"
+msgstr "Petunjuk kata sandi (opsional)"
+
+#. hintLine
+msgctxt "words:hintLine"
+msgid "Shown on the sign-in screen if you forget your password."
+msgstr "Ditunjukkan pada layar masuk jika Anda melupakan kata sandi."
+
+#. hintHasPassword
+msgctxt "words:hintHasPassword"
+msgid "The hint can't contain your password."
+msgstr "Petunjuk tidak bisa mengandung kata sandi Anda."
+
+#. privacyTitle
+msgctxt "words:privacyTitle"
+msgid "Choose privacy settings for your device"
+msgstr "Pilih pengaturan privasi untuk perangkat Anda"
+
+#. privacyText
+msgctxt "words:privacyText"
+msgid "Raye sends nothing about you: no ads, no tracking. You can change these at any time in Settings > Privacy & security."
+msgstr "Raye tidak mengirim apa-apa tentang diri Anda: tidak ada iklan, tidak apa pelacakan. Anda bisa ubah ini kapan saja di Pengaturan > Privasi & keamanan."
+
+#. location
+msgctxt "words:location"
+msgid "Location"
+msgstr "Lokasi"
+
+#. locationOn
+msgctxt "words:locationOn"
+msgid "Apps can ask to know where you are, for weather or maps. Raye asks you before each app gets it."
+msgstr "Aplikasi bisa meminta izin untuk tahu di mana Anda, untuk cuaca atau peta. Raye menanyakannya pada Anda sebelum setiap aplikasi mendapatkannya."
+
+#. locationOff
+msgctxt "words:locationOff"
+msgid "No app can know where you are."
+msgstr "Tidak ada aplikadi yang tahu di mana Anda."
+
+#. diagnostics
+msgctxt "words:diagnostics"
+msgid "Usage statistics"
+msgstr "Analisis penggunaan"
+
+#. diagnosticsOn
+msgctxt "words:diagnosticsOn"
+msgid "Send anonymous statistics to KDE, who make the desktop Raye is built on. Nothing that identifies you."
+msgstr "Kirim pesan statistik anonim kepada KDE, yang membuat desktop yang Raye gunakan. Tidak ada yang mengidentifikasi Anda ."
+
+#. diagnosticsOff
+msgctxt "words:diagnosticsOff"
+msgid "Nothing is sent."
+msgstr "Tidak ada yang terkirim."
+
+#. history
+msgctxt "words:history"
+msgid "Activity history"
+msgstr "Riwayat aktivitas"
+
+#. historyOn
+msgctxt "words:historyOn"
+msgid "Raye remembers the files and apps you use, so you can find them again quickly."
+msgstr "Raye mengingat file dan aplikasi yang Anda pakai, jadi Anda bisa menemukannya dengan cepat."
+
+#. historyOff
+msgctxt "words:historyOff"
+msgid "Raye doesn't remember the files and apps you use."
+msgstr "Raye tidak mengingat file dan aplikasi yang Anda pakai."
+
+#. on
+msgctxt "words:on"
+msgid "On"
+msgstr "Hidup"
+
+#. off
+msgctxt "words:off"
+msgid "Off"
+msgstr "Mati"
+
+#. desktopTitle
+msgctxt "words:desktopTitle"
+msgid "Choose your desktop"
+msgstr "Pilih tampilan desktop Anda"
+
+#. desktopText
+msgctxt "words:desktopText"
+msgid "This is what you'll see after you sign in. If you're not sure, keep the one we recommend."
+msgstr "Ini apa yang akan Anda dapat setelah Anda masuk. Jika Anda tidak yakin, pilih yang kami rekomendasikan."
+
+#. desktopPlasma
+msgctxt "words:desktopPlasma"
+msgid "Raye (recommended)"
+msgstr "Raye (direkomendasikan)"
+
+#. desktopPlasmaLine
+msgctxt "words:desktopPlasmaLine"
+msgid "The full Raye desktop, made to work like Windows: taskbar, Start menu, windows you drag and snap."
+msgstr "Raye desktop penuh, dibuat untuk bekerja seperti Windows: taskbar, manu Start, jendela yang Anda seret dan tempelkan."
+
+# Machine translation (2026-12), please review.
+#. desktopHyprland
+msgctxt "words:desktopHyprland"
+msgid "Hyprland"
+msgstr "Hyprland"
+
+#. desktopHyprlandLine
+msgctxt "words:desktopHyprlandLine"
+msgid "A tiling desktop: windows line up side by side on their own, and you do most things with the keyboard. For people who already know Hyprland."
+msgstr "Desktop tiling: jendela-jendela berjajar bersebelahan dengan sendirinya, dan Anda harus melakukan sebagian besar hal dengan keyboard. Untuk orang-orang yang sudah tahu Hyprland."
+
+#. desktopBoth
+msgctxt "words:desktopBoth"
+msgid "KDE Plasma stays installed too. You can switch between the two on the sign-in screen."
+msgstr "KDE Plasma tetap terinstal. Anda bisa memilih antara keduanya di layar masuk."
+
+# Machine translation (2026-12), please review.
+#. desktopStandard
+msgctxt "words:desktopStandard"
+msgid "KDE Plasma (standard)"
+msgstr "KDE Plasma (standar)"
+
+#. desktopStandardLine
+msgctxt "words:desktopStandardLine"
+msgid "KDE Plasma as KDE makes it: its own look, taskbar and shortcuts, on the same fast Raye system."
+msgstr "KDE Plasma bawaan KDE: tampilannya sendiri, taskbar, tombol pintasan, di atas sistem Raye yang cepat."
+
+#. desktopKeepRaye
+msgctxt "words:desktopKeepRaye"
+msgid "The Raye desktop stays installed too. You can switch between the two on the sign-in screen."
+msgstr "Desktop Raye tetap terinstal juga. Anda bisa memilih antara keduanya di layar masuk."
+
+#. desktopDownload
+msgctxt "words:desktopDownload"
+msgid "Raye downloads Hyprland while it installs, so stay connected to the internet."
+msgstr "Raye mengunduh Hyprland selama instalasi, jadi tetaplah terhubung ke internet."
+
+#. readyTitle
+msgctxt "words:readyTitle"
+msgid "Ready to install"
+msgstr "Siap untuk instal"
+
+#. readyText
+msgctxt "words:readyText"
+msgid "Check these choices. Raye starts installing when you select Install."
+msgstr "Cek pilihan ini. Raye memulai instalasi sesudah Anda pilih Instal."
+
+#. readyErase
+msgctxt "words:readyErase"
+msgid "Everything on this disk will be deleted, including your files, apps and settings."
+msgstr "Semua yang ada di dalam disk ini akan dihapus, termasuk file, aplikasi, dan pengaturan Anda."
+
+#. readyRegionCard
+msgctxt "words:readyRegionCard"
+msgid "Language and region"
+msgstr "Bahasa dan wilayah"
+
+#. readyLanguage
+msgctxt "words:readyLanguage"
+msgid "Language"
+msgstr "Bahasa"
+
+#. readyCountry
+msgctxt "words:readyCountry"
+msgid "Country or region"
+msgstr "Negara atau wilayah"
+
+#. readyKeyboard
+msgctxt "words:readyKeyboard"
+msgid "Keyboard"
+msgstr "Keyboard"
+
+#. readyDiskCard
+msgctxt "words:readyDiskCard"
+msgid "Disk"
+msgstr "Disk"
+
+#. readyDisk
+msgctxt "words:readyDisk"
+msgid "Drive"
+msgstr "Drive"
+
+#. readyWhat
+msgctxt "words:readyWhat"
+msgid "What happens"
+msgstr "Apa yang terjadi"
+
+#. readyWhatErase
+msgctxt "words:readyWhatErase"
+msgid "Erase the whole disk and install Raye"
+msgstr "Hapus seluruh isi disk dan instal Raye"
+
+#. readyWhatAlongside
+msgctxt "words:readyWhatAlongside"
+msgid "Install Raye next to what's already on the disk"
+msgstr "Instal Raye di sebelah apa yang sudah ada di dalam disk"
+
+#. readyWhatReplace
+msgctxt "words:readyWhatReplace"
+msgid "Replace one partition with Raye"
+msgstr "Ganti satu partisi dengan Raye"
+
+#. readyWhatOther
+msgctxt "words:readyWhatOther"
+msgid "Install Raye on this disk"
+msgstr "Instal Raye di disk ini"
+
+#. readyEncryption
+msgctxt "words:readyEncryption"
+msgid "Encryption"
+msgstr "Enkripsi"
+
+#. readyEncrypted
+msgctxt "words:readyEncrypted"
+msgid "On. You'll get a recovery key after setup."
+msgstr "Hidup. Anda mendapat kunci pemulihan setelah Setup
+#. readyNotEncrypted
+msgctxt "words:readyNotEncrypted"
+msgid "Off"
+msgstr "Mati"
+
+#. readyAccountCard
+msgctxt "words:readyAccountCard"
+msgid "Account"
+msgstr "Akun"
+
+#. readyName
+msgctxt "words:readyName"
+msgid "Name"
+msgstr "Nama"
+
+#. readyPcName
+msgctxt "words:readyPcName"
+msgid "PC name"
+msgstr "Nama komputer"
+
+#. readyDesktop
+msgctxt "words:readyDesktop"
+msgid "Desktop"
+msgstr "Desktop"
+
+#. readyDetailsShow
+msgctxt "words:readyDetailsShow"
+msgid "Show disk details"
+msgstr "Tampilkan detail disk"
+
+#. readyDetailsHide
+msgctxt "words:readyDetailsHide"
+msgid "Hide disk details"
+msgstr "Sembunyikan detail disk"
+
+#. installingTitle
+msgctxt "words:installingTitle"
+msgid "Installing Raye"
+msgstr "Menginstal Raye"
+
+#. installingText
+msgctxt "words:installingText"
+msgid "This takes a few minutes, longer on a slow disk. You can leave your PC alone."
+msgstr "Ini memakan beberapa menit, akan lebih lama pada disk lambat. Anda bisa menginggalkan komputer ini."
+
+#. installingKeepStick
+msgctxt "words:installingKeepStick"
+msgid "Keep the USB stick plugged in until Setup is finished."
+msgstr "Pastikan flashdisk tetap tercolok hingga Setup selesai."
+
+#. installStarting
+msgctxt "words:installStarting"
+msgid "Getting ready"
+msgstr "Menyiapkan"
+
+#. installStepOf
+msgctxt "words:installStepOf"
+msgid "Step %1 of %2"
+msgstr "Langkah %1 dari %2"
+
+#. installCheck
+msgctxt "words:installCheck"
+msgid "Checking the USB stick"
+msgstr "Memeriksa flashdisk"
+
+#. installDisk
+msgctxt "words:installDisk"
+msgid "Getting the disk ready"
+msgstr "Menyiapkan disk"
+
+#. installCopy
+msgctxt "words:installCopy"
+msgid "Copying Raye"
+msgstr "Menyalin Raye"
+
+#. installDownload
+msgctxt "words:installDownload"
+msgid "Downloading updates and language packs"
+msgstr "Mengunduh pembaruan dan paket bahasa"
+
+#. installDrivers
+msgctxt "words:installDrivers"
+msgid "Installing drivers"
+msgstr "Menginstal driver-driver"
+
+#. installSetup
+msgctxt "words:installSetup"
+msgid "Setting things up"
+msgstr "Menyiapkan hal-hal"
+
+#. installKernel
+msgctxt "words:installKernel"
+msgid "Installing the Raye kernel"
+msgstr "Menginstal kernel Raye"
+
+#. installFinish
+msgctxt "words:installFinish"
+msgid "Finishing up"
+msgstr "Menyelesaikan"
+
+#. showDetails
+msgctxt "words:showDetails"
+msgid "Show details"
+msgstr "Tampilkan detail"
+
+#. hideDetails
+msgctxt "words:hideDetails"
+msgid "Hide details"
+msgstr "Sembunyikan detail"
+
+#. tipStart
+msgctxt "words:tipStart"
+msgid "Press the Windows key to open Start: your apps, files and settings in one place."
+msgstr "Tekan tombol Windows untuk membuka menu Start: aplikasi, file, dan pengaturan Anda di satu tempat."
+
+#. tipStore
+msgctxt "words:tipStore"
+msgid "Get apps and games in one click from Raye Store."
+msgstr "Dapatkan aplikasi dan game dengan satu klik dari Raye Store."
+
+#. tipFiles
+msgctxt "words:tipFiles"
+msgid "Your files have a home in Files, with Documents, Pictures and Downloads ready."
+msgstr "File Anda memiliki tempat di Files, bersama Dokumen, Gambar, dan Unduhan siap."
+
+#. tipUpdate
+msgctxt "words:tipUpdate"
+msgid "Updates install while you work. Only the few that need a restart wait for one."
+msgstr "Pembaruan diinstal saat Anda bekerja. Hanya sedikit yang memerlukan mulai ulang yang menunggu giliran."
+
+#. doneTitle
+msgctxt "words:doneTitle"
+msgid "Raye is installed"
+msgstr "Raye telah terinstal"
+
+#. doneText
+msgctxt "words:doneText"
+msgid "Your PC restarts to finish. Take out the USB stick when the screen goes dark."
+msgstr "Komputer Anda memulai ulang untuk menyelesaikannya. Cabut flashdisk ketika layar berubah gelap."
+
+#. restartIn
+msgctxt "words:restartIn"
+msgid "Restarting in %1 s"
+msgstr "Memulai ulang dalam %1 detik"
+
+#. doneKernelTitle
+msgctxt "words:doneKernelTitle"
+msgid "One last step after the restart"
+msgstr "Satu langkah terakhir setelah mulai ulang"
+
+#. doneKernelSteps
+msgctxt "words:doneKernelSteps"
+msgid "A blue screen shows for 10 seconds. Press any key, choose Enroll MOK, then Continue, then Yes, and type this code. This code works at that restart only: if you miss it, Raye starts as usual and shows a new code to use instead."
+msgstr "Layar biru muncul untuk 10 detik. Tekan tombol apa saja, pilih daftar MOK (Enroll MOK), lalu Lanjutkan (Continue), lalu Ya (Yes), dan ketik kode ini. Kode ini hanya bekerja pada mulai ulang itu saja: jika Anda melewatkannya, Raye mulai seperti biasa dan menunjukkan kode baru untuk digunakan sebagai gantinya."
+
+#. failedTitle
+msgctxt "words:failedTitle"
+msgid "Something went wrong"
+msgstr "Sesuatu bermasalah"
+
+#. failedRoomTitle
+msgctxt "words:failedRoomTitle"
+msgid "There isn't enough room on this disk"
+msgstr "Tidak ada ruang cukup pada disk ini"
+
+#. failedBrokenTitle
+msgctxt "words:failedBrokenTitle"
+msgid "The disk stopped working"
+msgstr "Disk-nya berhenti bekerja"
+
+#. failedMediumTitle
+msgctxt "words:failedMediumTitle"
+msgid "The USB stick can't be read"
+msgstr "Flashdisk tidak bisa dibaca"
+
+#. failedMemoryTitle
+msgctxt "words:failedMemoryTitle"
+msgid "Your PC ran out of memory"
+msgstr "Komputer Anda kehabisan memori"
+
+#. failedPrepareTitle
+msgctxt "words:failedPrepareTitle"
+msgid "Raye couldn't get the disk ready"
+msgstr "Raye tidak bisa menyiapkan disk-nya"
+
+#. failedStartTitle
+msgctxt "words:failedStartTitle"
+msgid "This PC can't start Raye yet"
+msgstr "Komputer ini belum bisa memulai Raye"
+
+#. failedUntouched
+msgctxt "words:failedUntouched"
+msgid "Raye isn't installed. Nothing on the disk was changed."
+msgstr "Raye tidak terinstal. Tidak ada yang berubah pada disk."
+
+#. failedPrepare
+msgctxt "words:failedPrepare"
+msgid "Try again. If it happens again, pick another disk."
+msgstr "Coba lagi. Jika ini terjadi lagi, pilih disk lain."
+
+#. failedStart
+msgctxt "words:failedStart"
+msgid "Raye was copied, but this PC wouldn't be able to start it. Try again. If it happens again, restart from the USB stick and start Setup once more."
+msgstr "Raye telah disalin, tapi komputer ini tidak bisa memulainya. Coba lagi. Jika ini terjadi lagi, mulai ulang dari flashdisk dan mulai Setup."
+
+#. failedCode
+msgctxt "words:failedCode"
+msgid "If you ask for help, give this code: %1"
+msgstr "Jika Anda meminta bantuan, berikan kode ini: %1"
+
+#. stickGoneTitle
+msgctxt "words:stickGoneTitle"
+msgid "The USB stick was taken out"
+msgstr "Flashdisk telah dicabut"
+
+#. stickGoneText
+msgctxt "words:stickGoneText"
+msgid "Raye needs it until Setup is finished. Put it back in, then restart the PC and start Setup again."
+msgstr "Raye membutuhkannya hingga Setup selesai. Hubungkan kembali, lalu mulai ulang komputer ini dan mulai Setup kembali."
+
+#. startWindows
+msgctxt "words:startWindows"
+msgid "Restart into Windows"
+msgstr "Mulai ulang ke Windows"
+
+#. unfinished
+msgctxt "words:unfinished"
+msgid "An earlier install of Raye on this PC didn't finish, for example because of a power cut. That copy can't start. Go on with Setup to install Raye again."
+msgstr "Instalasi sebelumnya dari Raye di komputer ini tidak terselesaikan, contohnya karena pemadaman listrik. Salinan itu tidak bisa dimulai. Lanjutkan bersama setup untuk memasang Raye kembali."
+
+#. rayeFiles
+msgctxt "words:rayeFiles"
+msgid "Files saved by an earlier install wait on this PC, in the partition named raye_files. Copy them to another disk before you erase the disk they are on."
+msgstr "File yang disimpan oleh instalasi awal akan menunggu di komputer ini, di dalam partisi bernama raye_files. Salin file di dalamnya sebelum Anda menghapus disk-nya."
+
+#. confirmEraseFiles
+msgctxt "words:confirmEraseFiles"
+msgid "Your files saved by an earlier install (raye_files) are on this disk and will be deleted too."
+msgstr "File Anda yang disimpan oleh instalasi sebelumnya (raye_files) berada di disk ini dan akan dihapus juga."
+
+#. failedText
+msgctxt "words:failedText"
+msgid "Raye couldn't be installed."
+msgstr "Raye tidak bisa terinstal."
+
+#. failedDetails
+msgctxt "words:failedDetails"
+msgid "What happened"
+msgstr "Apa yang terjadi"
+
+#. failedRestart
+msgctxt "words:failedRestart"
+msgid "Try again. If it happens again, restart the PC from the USB stick. The details can help someone find out why."
+msgstr "Coba lagi. jika terjadi lagi, mulai ulang komputer ini dari flashdisk. Detail ini dapat membantu menemukan masalahnya."
+
+#. failedMedium
+msgctxt "words:failedMedium"
+msgid "Raye couldn't read the USB stick it started from: it may have been written badly or be worn out. Write the stick again, on another one if you can, and start over."
+msgstr "Raye tidak bisa membaca flashdisk tersebut: mungkin telah ditulis dengan salah atau sudah aus. Tulis kembali stiknya, pada flashdisk lain jika ada, dan mulai kembali."
+
+# Machine translation (2026-12), please review.
+#. failedDiskFull
+msgctxt "words:failedDiskFull"
+msgid "The disk you picked doesn't have enough room. Free some space on it, or start over and pick another disk or a bigger part of this one."
+msgstr "Disk yang Anda pilih tidak memiliki ruang yang cukup. Kosongkan ruang padanya, atau mulai ulang dan pilih disk lain atau bagian lain dari disk ini."
+
+#. failedDiskBroken
+msgctxt "words:failedDiskBroken"
+msgid "The disk you picked stopped working while Raye was being written. If it is an external disk, check its cable. If it happens again, the disk may be failing: save what matters on it and try another one."
+msgstr "Disk yang Anda pilih berhenti bekerja ketika Raye sedang menulis. Jika itu adalah disk eksternal, periksa kabelnya. Jika itu terjadi lagi, disk tersebut mungkin mengalami kerusakan: simpan data berharga di dalamnya dan coba yang lain."
+
+#. failedMemory
+msgctxt "words:failedMemory"
+msgid "Your PC ran out of memory during the install. Close everything else, or restart from the USB stick, and try again."
+msgstr "Komputer ini kehabisan memori ketika proses instalasi. Tutup hal lainnya, atau mulai ulang dari flashdisk, dan coba lagi."
+
+#. tryAgain
+msgctxt "words:tryAgain"
+msgid "Try again"
+msgstr "Coba lagi"
+
+#. saveLog
+msgctxt "words:saveLog"
+msgid "Save the log"
+msgstr "Simpan log"
+
+#. saveLogDone
+msgctxt "words:saveLogDone"
+msgid "The log is saved on your USB stick (%1)."
+msgstr "Log tersebut tersimpan di flashdisk Anda (%1)."
+
+#. saveLogNone
+msgctxt "words:saveLogNone"
+msgid "Plug in another USB stick, then choose Save the log again. The stick Raye started from can't be written to."
+msgstr "Hubungkan flashdisk lain, lalu pilih Simpan log kembali. Stik di mana Raye mulai tidak bisa ditulisi."
+
+#. saveLogFailed
+msgctxt "words:saveLogFailed"
+msgid "The log couldn't be saved. Try another USB stick."
+msgstr "Log tidak bisa disimpan. Coba flashdisk lainnya."
+
+#. failedFilesWait
+msgctxt "words:failedFilesWait"
+msgid "Your files are safe on the partition named raye_files of this disk. Don't erase this disk before you have copied them somewhere else."
+msgstr "File Anda aman di dalam partisi bernama raye_files di dalam disk ini. Jangan hapus disk ini sebelum Anda menyalin data tersebut ke tempat lain."
+
+#. readyBadStick
+msgctxt "words:readyBadStick"
+msgid "This USB stick is damaged: its files don't match the original. Raye can't be installed from it. Write the stick again, on another one if you can."
+msgstr "Flashdisk ini rusak: file di dalamnya tidak sesuai dengan aslinya. Raye tidak bisa diinstal darinya. Tulis ulang flashdisknya, pada flashdisk lain jika ada."
+
+#. licences
+msgctxt "words:licences"
+msgid "Licenses"
+msgstr "Lisensi"
+
+#. licenceText
+msgctxt "words:licenceText"
+msgid "Raye Setup uses Calamares, free software under the GNU GPL 3.0 or later. © 2014-2017 Teo Mrnjavac, © 2017-2024 Adriaan de Groot and the Calamares team."
+msgstr "Setup Raye memakai Calamares, software bebas dan gratis di bawah lisensi GNU GPL 3.0 atau lebih baru. © 2014-2017 Teo Mrnjavac, © 2017-2024 Adriaan de Groot dan tim Calamares."
+
+#. hardwareSummaryTitle
+msgctxt "words:hardwareSummaryTitle"
+msgid "Hardware check"
+msgstr "Pemeriksaan hardware"
+
+# Machine translation (2026-12), please review.
+#. hardwareSummaryLine
+msgctxt "words:hardwareSummaryLine"
+msgid "%1 · %2 · %3"
+msgstr "%1 · %2 · %3"
+
+# Machine translation (2026-12), please review.
+#. firmwareUefi
+msgctxt "words:firmwareUefi"
+msgid "UEFI"
+msgstr "UEFI"
+
+# Machine translation (2026-12), please review.
+#. firmwareBios
+msgctxt "words:firmwareBios"
+msgid "BIOS"
+msgstr "BIOS"
+
+#. cpuOptimizedReady
+msgctxt "words:cpuOptimizedReady"
+msgid "x86-64-v3 optimized"
+msgstr "Teroptimasi x86-64-v3"
+
+# Machine translation (2026-12), please review.
+#. cpuLevelLabel
+msgctxt "words:cpuLevelLabel"
+msgid "x86-64-v%1"
+msgstr "x86-64-v%1"
+
+#. diskCountOne
+msgctxt "words:diskCountOne"
+msgid "1 drive detected"
+msgstr "1 drive terdeteksi"
+
+#. diskCountMany
+msgctxt "words:diskCountMany"
+msgid "%1 drives detected"
+msgstr "%1 drive terdeteksi"
+
+#. diskProbeSummaryTitle
+msgctxt "words:diskProbeSummaryTitle"
+msgid "Detected drives"
+msgstr "Drive terdeteksi"
+
+# Machine translation (2026-12), please review.
+#. diskProbeEntry
+msgctxt "words:diskProbeEntry"
+msgid "%1 (%2 · %3)"
+msgstr "%1 (%2 · %3)"
+
+# Machine translation (2026-12), please review.
+#. diskProbePartitions
+msgctxt "words:diskProbePartitions"
+msgid "%1 partitions"
+msgstr "%1 partisi"
+
+# Machine translation (2026-12), please review.
+#. diskProbeOnePartition
+msgctxt "words:diskProbeOnePartition"
+msgid "1 partition"
+msgstr "1 partisi"
+
+#. diskProbeEmpty
+msgctxt "words:diskProbeEmpty"
+msgid "Empty"
+msgstr "Kosong"

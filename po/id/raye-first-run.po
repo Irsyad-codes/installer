@@ -1,0 +1,170 @@
+# id translation of raye-first-run.
+# This file is distributed under the same license as the Raye packages.
+msgid ""
+msgstr ""
+"Project-Id-Version: raye-first-run\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. heading
+msgctxt "words:heading"
+msgid "Write down your recovery key"
+msgstr "Catat kunci pemulihan Anda"
+
+#. why
+msgctxt "words:why"
+msgid "Your disk is encrypted. If you forget its password or move the disk to another PC, this key is the only way to open it. Keep it somewhere other than this PC."
+msgstr "Disk Anda terenkripsi. Jika Anda lupa kata sandinya atau memindahkan disk tersebut ke komputer lain, kunci ini adalah satu-satunya cara untuk membukanya. Simpan kunci di tempat selain komputer ini."
+
+#. copy
+msgctxt "words:copy"
+msgid "Copy"
+msgstr "Salin"
+
+#. copied
+msgctxt "words:copied"
+msgid "Copied"
+msgstr "Tersalin"
+
+#. save
+msgctxt "words:save"
+msgid "Save a copy…"
+msgstr "Simpan salinan…"
+
+#. savedBox
+msgctxt "words:savedBox"
+msgid "I saved my recovery key"
+msgstr "Saya sudah menyimpan kunci pemulihan saya"
+
+#. done
+msgctxt "words:done"
+msgid "Done"
+msgstr "Selesai"
+
+#. later
+msgctxt "words:later"
+msgid "Later"
+msgstr "Nanti"
+
+#. copySaveError
+msgctxt "words:copySaveError"
+msgid "Couldn’t save a copy of the recovery key."
+msgstr "Tidak bisa membuat salinan dari kunci pemulihan."
+
+#. fileKind
+msgctxt "words:fileKind"
+msgid "Text file (*.txt)"
+msgstr "File teks (*.txt)"
+
+#. sheetHeading
+msgctxt "welcomeWords:sheetHeading"
+msgid "Set up this PC"
+msgstr "Siapkan komputer ini"
+
+#. sheetBody
+msgctxt "welcomeWords:sheetBody"
+msgid "Everything here is also in Settings. You can close this page and do it later."
+msgstr "Semua yang ada di sini juga ada di Pengaturan. Anda bisa tutup halaman ini dan melakukannya nanti."
+
+#. lookHeading
+msgctxt "welcomeWords:lookHeading"
+msgid "Desktop style"
+msgstr "Gaya desktop"
+
+#. driversLine
+msgctxt "welcomeWords:driversLine"
+msgid "For example for your graphics card"
+msgstr "Contohnya untuk kartu grafis Anda"
+
+#. updatesLine
+msgctxt "welcomeWords:updatesLine"
+msgid "Fixes that came out after your copy of Raye"
+msgstr "Perbaikan yang dirilis setelah salinan Raye milik Anda"
+
+#. appsLine
+msgctxt "welcomeWords:appsLine"
+msgid "Browsers, games, office and music"
+msgstr "Browser, game, perkantoran, dan musik"
+
+#. accountLine
+msgctxt "welcomeWords:accountLine"
+msgid "Optional, to use your settings on another PC"
+msgstr "Opsional, untuk menggunakan pengaturan Anda di komputer lain"
+
+#. closeWelcome
+msgctxt "welcomeWords:closeWelcome"
+msgid "Close"
+msgstr "Tutup"
+
+#. welcomeHeading
+msgctxt "welcomeWords:welcomeHeading"
+msgid "Welcome to Raye"
+msgstr "Selamat datang di Raye"
+
+#. driversHeading
+msgctxt "welcomeWords:driversHeading"
+msgid "Drivers"
+msgstr "Driver"
+
+#. updatesHeading
+msgctxt "welcomeWords:updatesHeading"
+msgid "Updates"
+msgstr "Pembaruan"
+
+#. appsHeading
+msgctxt "welcomeWords:appsHeading"
+msgid "Apps"
+msgstr "Aplikasi"
+
+#. accountHeading
+msgctxt "welcomeWords:accountHeading"
+msgid "Raye account"
+msgstr "Akun Raye"
+
+#. lookEleven
+msgctxt "welcomeWords:lookEleven"
+msgid "Centered taskbar, round corners"
+msgstr "Taskbar rata tengah, sudut membulat"
+
+#. lookTen
+msgctxt "welcomeWords:lookTen"
+msgid "Square tiles, Start on the left"
+msgstr "Ubin persegi, tombol Start di kiri"
+
+#. lookSeven
+msgctxt "welcomeWords:lookSeven"
+msgid "Glass windows, round Start button"
+msgstr "Jendela kaca, tombol Start bulat"
+
+#. helpDiscord
+msgctxt "welcomeWords:helpDiscord"
+msgid "Join the Raye Discord"
+msgstr "Gabung dengan Discord Raye"
+
+#. helpHandbook
+msgctxt "welcomeWords:helpHandbook"
+msgid "Read the handbook"
+msgstr "Baca buku panduan"
+
+#. openSettings
+msgctxt "welcomeWords:openSettings"
+msgid "Open Settings"
+msgstr "Buka Pengaturan"
+
+#. openStore
+msgctxt "welcomeWords:openStore"
+msgid "Open the Store"
+msgstr "Buka Store"
+
+#. welcomeSaveError
+msgctxt "welcomeWords:welcomeSaveError"
+msgid "Couldn’t save your progress. Please try again."
+msgstr "Tidak bisa menyimpan progres Anda. Mohon coba lagi."
+
+#. welcomeOpenError
+msgctxt "welcomeWords:welcomeOpenError"
+msgid "Couldn’t open that destination."
+msgstr "Tidak bisa membuka tujuan tersebut."

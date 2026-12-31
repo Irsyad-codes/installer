@@ -252,7 +252,7 @@ msgstr "Instal"
 #. stageOf
 msgctxt "words:stageOf"
 msgid "Step %1 of %2: %3"
-msgstr "Langah %1 dari %2 : %3"
+msgstr "Langkah %1 dari %2: %3"
 
 #. quitTitle
 msgctxt "words:quitTitle"
@@ -382,7 +382,7 @@ msgstr "Windows terenkripsi (BitLocker), jadi Raye tidak bisa membuat ruang di s
 #. hibernated
 msgctxt "words:hibernated"
 msgid "Windows isn't fully shut down, so Raye can't make room next to it. Start Windows, then hold Shift while you select Shut down in Start, and start from the USB stick again."
-msgstr "Windows belum dimatikan sepenuhnya, jadi Raye tidak bisa membuat ruang di sampingnya. Mulai Windows, lalu tekan Shift ketika Anda memilih Matikan (Shut down) di menu start dan mulai dari flashdisk lagi."
+msgstr "Windows belum dimatikan sepenuhnya, jadi Raye tidak bisa membuat ruang di sampingnya. Mulai Windows, lalu tekan Shift ketika Anda memilih Matikan (Shut down) di menu Start dan mulai dari flashdisk lagi."
 
 #. ntfsDirty
 msgctxt "words:ntfsDirty"
@@ -397,7 +397,7 @@ msgstr "Windows ingin memeriksa disk ini terlebih dahulu. Mulai Windows dan biar
 #. ntfsBusy
 msgctxt "words:ntfsBusy"
 msgid "Something else is holding this Windows volume -- another system that is still running, or a RAID set the firmware set up. Raye can't make room next to it."
-msgstr "Sesuatu masih menahan volume Windows ini -- sistem lain yang masih berjalan, atau perangkat RAID yang disiapkan firmware. Raye tidak bisa membuat ruang di sebelahnya ."
+msgstr "Sesuatu masih menahan volume Windows ini -- sistem lain yang masih berjalan, atau perangkat RAID yang disiapkan firmware. Raye tidak bisa membuat ruang di sebelahnya."
 
 #. ntfsUnknown
 msgctxt "words:ntfsUnknown"
@@ -407,7 +407,7 @@ msgstr "Raye tidak bisa mendeteksi volume Windows pada disk ini, jadi Raye tidak
 #. sharedEfi
 msgctxt "words:sharedEfi"
 msgid "Another Linux system starts from this disk. Raye gets a boot partition of its own next to it, so that system keeps starting the way it does now."
-msgstr "Sistem Linux lain mulai dari disk ini. Raye mendapat partisi boot miliknya sendiri disebelahnya, jadi sistem itu akan tetap mulai dengan caranya sekarang."
+msgstr "Sistem Linux lain mulai dari disk ini. Raye mendapat partisi boot miliknya sendiri di sebelahnya, jadi sistem itu akan tetap mulai dengan caranya sekarang."
 
 #. linuxHibernated
 msgctxt "words:linuxHibernated"
@@ -1012,78 +1012,77 @@ msgstr "Kata sandi untuk disk"
 #. diskPassAgainLabel
 msgctxt "words:diskPassAgainLabel"
 msgid "Confirm disk password"
-msgstr "Konfimasi kata sandi untuk disk"
+msgstr "Konfirmasi kata sandi untuk disk"
 
 #. diskPassShort
 msgctxt "words:diskPassShort"
 msgid "Use at least %1 characters."
-msgstr "Utilisez au moins %1 caractères."
+msgstr "Minimal %1 karakter."
 
 #. diskPassMismatch
 msgctxt "words:diskPassMismatch"
 msgid "The passwords don't match."
-msgstr "Les mots de passe ne correspondent pas."
+msgstr "Kata sandi tidak cocok."
 
 #. diskLookAgain
 msgctxt "words:diskLookAgain"
 msgid "Refresh"
-msgstr "Actualiser"
+msgstr "Segarkan"
 
 #. diskDetailErase
 msgctxt "words:diskDetailErase"
 msgid "Everything on %1 is deleted."
-msgstr "Tout ce qui se trouve sur %1 est supprimé."
+msgstr "Semua yang ada di dalam %1 akan dihapus."
 
 #. diskDetailShrink
 msgctxt "words:diskDetailShrink"
 msgid "%1 keeps %2."
-msgstr "%1 garde %2."
+msgstr "%1 menyimpan %2."
 
 #. diskDetailRaye
 msgctxt "words:diskDetailRaye"
 msgid "Raye gets %1."
-msgstr "Raye obtient %1."
+msgstr "Raye mendapatkan %1."
 
 #. diskDetailReplace
 msgctxt "words:diskDetailReplace"
 msgid "%1 (%2) is deleted. Everything else stays."
-msgstr "%1 (%2) est supprimé. Tout le reste ne change pas."
+msgstr "%1 (%2) akan dihapus. Yang lainnya tidak berubah."
 
 #. diskDetailEncrypted
 msgctxt "words:diskDetailEncrypted"
 msgid "Raye is encrypted."
-msgstr "Raye est chiffré."
+msgstr "Raye terenkripsi."
 
 #. folderDesktop
 msgctxt "words:folderDesktop"
 msgid "Desktop"
-msgstr "Bureau"
+msgstr "Desktop"
 
-# Machine translation (2026-12), please review.
 #. folderDocuments
 msgctxt "words:folderDocuments"
 msgid "Documents"
-msgstr "Documents"
+msgstr "Dokumen"
 
 #. folderDownloads
 msgctxt "words:folderDownloads"
 msgid "Downloads"
-msgstr "Téléchargements"
+msgstr "Unduhan"
 
 #. folderMusic
 msgctxt "words:folderMusic"
 msgid "Music"
-msgstr "Musique"
+msgstr "Musik"
 
 #. folderPictures
 msgctxt "words:folderPictures"
 msgid "Pictures"
-msgstr "Images"
+msgstr "Gambar"
 
 #. folderVideos
 msgctxt "words:folderVideos"
 msgid "Videos"
-msgstr "Vidéos"
+msgstr "Video"
 
 #. folderFirefox
 msgctxt "words:folderFirefox"
@@ -1103,67 +1102,67 @@ msgstr "Profil Chromium"
 #. keptWallpaper
 msgctxt "words:keptWallpaper"
 msgid "Your wallpaper"
-msgstr "Votre fond d'écran"
+msgstr "Wallpaper Anda"
 
 #. keptWifi
 msgctxt "words:keptWifi"
 msgid "Saved Wi-Fi networks"
-msgstr "Réseaux Wi-Fi enregistrés"
+msgstr "Jaringan Wi-Fi tersimpan"
 
 #. keptWifiCount
 msgctxt "words:keptWifiCount"
 msgid "%1 networks"
-msgstr "%1 réseaux"
+msgstr "%1 jaringan"
 
 #. keptApps
 msgctxt "words:keptApps"
 msgid "Your apps, reinstalled from the Store"
-msgstr "Vos applis, réinstallées depuis le Store"
+msgstr "Aplikasi Anda, diinstal ulang dari Store"
 
 #. keptAppsCount
 msgctxt "words:keptAppsCount"
 msgid "%1 apps"
-msgstr "%1 applis"
+msgstr "%1 aplikasi"
 
 #. diskKeepTitle
 msgctxt "words:diskKeepTitle"
 msgid "Replace %1 and keep my files"
-msgstr "Remplacer %1 et garder mes fichiers"
+msgstr "Ganti %1 dan biarkan file saya"
 
 #. diskKeepLine
 msgctxt "words:diskKeepLine"
 msgid "Your Desktop, Documents, Downloads, Music, Pictures and Videos come with you (%2). Everything else on %1 is deleted."
-msgstr "Votre Bureau, vos Documents, Téléchargements, Musique, Images et Vidéos vous suivent (%2). Tout le reste de %1 est supprimé."
+msgstr "Desktop, Dokumen, Unduhan, Musik, Gambar, dan Video Anda datang bersama Anda (%2). Sisa yang berada pada %1 dihapus."
 
 #. diskKeepRoom
 msgctxt "words:diskKeepRoom"
 msgid "Raye can't keep your files from %1 here: copying them safely takes %2 on this disk, and there's %3. Copy them to a USB drive first, or free up some space in it."
-msgstr "Raye ne peut pas garder vos fichiers de %1 ici : les copier sans risque demande %2 sur ce disque, et il y a %3. Copiez-les d'abord sur une clé USB, ou libérez-y de la place."
+msgstr "Raye tidak bisa menyimpan file Anda dari %1 di sini: menyalinnya dengan aman memakan %2 pada disk ini, dan ada %3. Salin ke flashdisk terlebih dahulu atau kosongkan ruang di dalamnya."
 
 #. diskKeepUnreadable
 msgctxt "words:diskKeepUnreadable"
 msgid "Some of your files on %1 can't be read, so Raye can't promise to keep them. Copy them to a USB drive first."
-msgstr "Certains de vos fichiers de %1 ne peuvent pas être lus : Raye ne peut pas promettre de les garder. Copiez-les d'abord sur une clé USB."
+msgstr "Beberapa file Anda di %1 tidak bisa dibaca, jadi Raye tidak berjanji bisa menyimpan mereka. Salin ke flashdisk terlebih dahulu."
 
 #. confirmKeepTitle
 msgctxt "words:confirmKeepTitle"
 msgid "Replace %1 and keep your files?"
-msgstr "Remplacer %1 et garder vos fichiers ?"
+msgstr "Ganti %1 dan simpan file Anda?"
 
 #. confirmKeepStage
 msgctxt "words:confirmKeepStage"
 msgid "Raye copies these folders into your new account and checks every file. Then %1 is deleted, with its apps, settings and every other file."
-msgstr "Raye copie ces dossiers dans votre nouveau compte et vérifie chaque fichier. Ensuite %1 est supprimé, avec ses applis, ses paramètres et tous ses autres fichiers."
+msgstr "Raye menyalin folder-folder ini ke akun baru Anda dan memeriksa setiap file. Kemudian %1 dihapus, dengan aplikasi, pengaturan, dan file lainnya."
 
 #. confirmKeepHome
 msgctxt "words:confirmKeepHome"
 msgid "These folders move into your new account. The partition they're on stays as it is. %1 is deleted, with its apps and settings."
-msgstr "Ces dossiers vont dans votre nouveau compte. La partition où ils se trouvent ne change pas. %1 est supprimé, avec ses applis et ses paramètres."
+msgstr "Folder-folder ini dipindahkan ke akun baru Anda. Partisi tempat mereka tetap ada sebagaimana awalnya. %1 dihapus, dengan aplikasi dan pengaturannya."
 
 #. confirmKeepSafe
 msgctxt "words:confirmKeepSafe"
 msgid "If a single file can't be copied, %1 isn't deleted."
-msgstr "Si un seul fichier ne peut pas être copié, %1 n'est pas supprimé."
+msgstr "Jika sebuah file tidak bisa disalin, %1 tidak akan dihapus."
 
 # Machine translation (2026-12), please review.
 #. confirmKeepFolder
@@ -1174,67 +1173,67 @@ msgstr "%1 (%2)"
 #. confirmKeepFiles
 msgctxt "words:confirmKeepFiles"
 msgid "%1 · %2 files"
-msgstr "%1 · %2 fichiers"
+msgstr "%1 · %2 file"
 
 #. confirmKeep
 msgctxt "words:confirmKeep"
 msgid "Replace and keep"
-msgstr "Remplacer et garder"
+msgstr "Ganti dan simpan"
 
 #. diskDetailKeep
 msgctxt "words:diskDetailKeep"
 msgid "%1 is replaced by Raye. Your folders (%2) come to your new account first."
-msgstr "%1 est remplacé par Raye. Vos dossiers (%2) vont d'abord dans votre nouveau compte."
+msgstr "%1 diganti oleh Raye. Folder Anda (%2) datang ke akun baru Anda pertama."
 
 #. keepDone
 msgctxt "words:keepDone"
 msgid "Your files from %1 are in your folders."
-msgstr "Vos fichiers de %1 sont dans vos dossiers."
+msgstr "File Anda dari %1 ada di folder Anda."
 
 #. keepLeft
 msgctxt "words:keepLeft"
 msgid "Some of your files couldn't be copied. Nothing was lost: all of them are still on this PC, in the partition named raye_files."
-msgstr "Certains de vos fichiers n'ont pas pu être copiés. Rien n'est perdu : ils sont tous encore sur ce PC, dans la partition nommée raye_files."
+msgstr "Beberapa file Anda tidak bisa disalin. Tidak ada yang hilang: semuanya masih ada di komputer ini, di dalam partisi bernama raye_files."
 
 #. keepNotMoved
 msgctxt "words:keepNotMoved"
 msgid "Some of your folders couldn't be moved. Nothing was deleted: they're still in your Home folder."
-msgstr "Certains de vos dossiers n'ont pas pu être déplacés. Rien n'a été supprimé : ils sont toujours dans votre dossier personnel."
+msgstr "Beberapa folder Anda tidak bisa dipindahkan. Tidak ada yang dihapus: mereka tetap di folder Home Anda."
 
 #. doneDesktopFallback
 msgctxt "words:doneDesktopFallback"
 msgid "Hyprland couldn't be installed, so Raye starts with KDE Plasma."
-msgstr "Hyprland n'a pas pu être installé, Raye démarrera donc avec KDE Plasma."
+msgstr "Hyprland tidak bisa diinstal, jadi Raye mulai dengan KDE Plasma."
 
 #. deviceTitle
 msgctxt "words:deviceTitle"
 msgid "Let's name your device"
-msgstr "Donnons un nom à votre appareil"
+msgstr "Mari pilih nama untuk perangkat Anda"
 
 #. deviceText
 msgctxt "words:deviceText"
 msgid "A name makes it easier to recognize this PC on your network and when you share files."
-msgstr "Un nom permet de reconnaître plus facilement ce PC sur votre réseau et quand vous partagez des fichiers."
+msgstr "Sebuah nama membuat lebih mudah untuk mengidentifikasi komputer ini di dalam jaringan dan ketika Anda berbagi file."
 
 #. deviceName
 msgctxt "words:deviceName"
 msgid "Device name"
-msgstr "Nom de l'appareil"
+msgstr "Nama perangkat"
 
 #. deviceRules
 msgctxt "words:deviceRules"
 msgid "Letters, numbers and hyphens, up to 63 characters. No spaces."
-msgstr "Lettres, chiffres et traits d'union, 63 caractères au plus. Pas d'espace."
+msgstr "Huruf, angka, dan tanda hubung, hingga 63 karakter. Tanpa spasi."
 
 #. deviceSkip
 msgctxt "words:deviceSkip"
 msgid "Leave it empty and Raye picks one from your name."
-msgstr "Laissez vide et Raye en choisira un d'après votre nom."
+msgstr "Biarkan kosong maka Raye akan memilihkan dari nama Anda."
 
 #. accountTitle
 msgctxt "words:accountTitle"
 msgid "Sign in with your Raye account"
-msgstr "Connectez-vous avec votre compte Raye"
+msgstr "Masuk dengan akun Raye"
 
 #. accountText
 msgctxt "words:accountText"
@@ -1259,7 +1258,7 @@ msgstr "Masuk nanti"
 #. accountChosen
 msgctxt "words:accountChosen"
 msgid "After setup, Raye opens the account website so you can sign in."
-msgstr "Setelah setup, Raye membuka akun website jadi Anda bisa masuk ."
+msgstr "Setelah setup, Raye membuka akun website jadi Anda bisa masuk."
 
 #. userTitle
 msgctxt "words:userTitle"
@@ -1324,7 +1323,7 @@ msgstr "Pilih pengaturan privasi untuk perangkat Anda"
 #. privacyText
 msgctxt "words:privacyText"
 msgid "Raye sends nothing about you: no ads, no tracking. You can change these at any time in Settings > Privacy & security."
-msgstr "Raye tidak mengirim apa-apa tentang diri Anda: tidak ada iklan, tidak apa pelacakan. Anda bisa ubah ini kapan saja di Pengaturan > Privasi & keamanan."
+msgstr "Raye tidak mengirim apa-apa tentang diri Anda: tidak ada iklan, tidak ada pelacakan. Anda bisa ubah ini kapan saja di Pengaturan > Privasi & keamanan."
 
 #. location
 msgctxt "words:location"
@@ -1339,7 +1338,7 @@ msgstr "Aplikasi bisa meminta izin untuk tahu di mana Anda, untuk cuaca atau pet
 #. locationOff
 msgctxt "words:locationOff"
 msgid "No app can know where you are."
-msgstr "Tidak ada aplikadi yang tahu di mana Anda."
+msgstr "Tidak ada aplikasi yang tahu di mana Anda."
 
 #. diagnostics
 msgctxt "words:diagnostics"
@@ -1349,7 +1348,7 @@ msgstr "Analisis penggunaan"
 #. diagnosticsOn
 msgctxt "words:diagnosticsOn"
 msgid "Send anonymous statistics to KDE, who make the desktop Raye is built on. Nothing that identifies you."
-msgstr "Kirim pesan statistik anonim kepada KDE, yang membuat desktop yang Raye gunakan. Tidak ada yang mengidentifikasi Anda ."
+msgstr "Kirim pesan statistik anonim kepada KDE, yang membuat desktop yang Raye gunakan. Tidak ada yang mengidentifikasi Anda."
 
 #. diagnosticsOff
 msgctxt "words:diagnosticsOff"
@@ -1399,7 +1398,7 @@ msgstr "Raye (direkomendasikan)"
 #. desktopPlasmaLine
 msgctxt "words:desktopPlasmaLine"
 msgid "The full Raye desktop, made to work like Windows: taskbar, Start menu, windows you drag and snap."
-msgstr "Raye desktop penuh, dibuat untuk bekerja seperti Windows: taskbar, manu Start, jendela yang Anda seret dan tempelkan."
+msgstr "Raye desktop penuh, dibuat untuk bekerja seperti Windows: taskbar, menu Start, jendela yang Anda seret dan tempelkan."
 
 # Machine translation (2026-12), please review.
 #. desktopHyprland
@@ -1516,7 +1515,7 @@ msgstr "Enkripsi"
 #. readyEncrypted
 msgctxt "words:readyEncrypted"
 msgid "On. You'll get a recovery key after setup."
-msgstr "Hidup. Anda mendapat kunci pemulihan setelah Setup
+msgstr "Hidup. Anda mendapat kunci pemulihan setelah Setup."
 #. readyNotEncrypted
 msgctxt "words:readyNotEncrypted"
 msgid "Off"
@@ -1560,7 +1559,7 @@ msgstr "Menginstal Raye"
 #. installingText
 msgctxt "words:installingText"
 msgid "This takes a few minutes, longer on a slow disk. You can leave your PC alone."
-msgstr "Ini memakan beberapa menit, akan lebih lama pada disk lambat. Anda bisa menginggalkan komputer ini."
+msgstr "Ini memakan beberapa menit, akan lebih lama pada disk lambat. Anda bisa meninggalkan komputer ini."
 
 #. installingKeepStick
 msgctxt "words:installingKeepStick"
@@ -1770,7 +1769,7 @@ msgstr "Apa yang terjadi"
 #. failedRestart
 msgctxt "words:failedRestart"
 msgid "Try again. If it happens again, restart the PC from the USB stick. The details can help someone find out why."
-msgstr "Coba lagi. jika terjadi lagi, mulai ulang komputer ini dari flashdisk. Detail ini dapat membantu menemukan masalahnya."
+msgstr "Coba lagi. Jika terjadi lagi, mulai ulang komputer ini dari flashdisk. Detail ini dapat membantu menemukan masalahnya."
 
 #. failedMedium
 msgctxt "words:failedMedium"
